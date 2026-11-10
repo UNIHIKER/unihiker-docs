@@ -62,7 +62,7 @@ SHA256SUMS.txt
 licenses/
 ```
 
-The four BIN files in `firmware/` are used for flashing. Use `k10-usb-config.html` to configure your device afterward. The remaining files contain instructions, checksums, and licenses; you do not flash them to K10.
+The four BIN files in `firmware/` are used for flashing. Use [`k10-usb-config.html`](img/k10-usb-config.html) to configure your device afterward. The remaining files contain instructions, checksums, and licenses; you do not flash them to K10.
 
 <p align="center">
   <img src="../img/muse/muse_1.png" alt="GitHub release assets with the UNIHIKER K10 Muse full firmware v0.1.0 download highlighted." width="1000" />

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-UCw382hB22oRfL59veFl6BXGtmw65fEN1YaI2W/i75g='; style-src 'sha256-NxlHndWp8SGZ2fyruJQV53F68//ydIw6eWxLr5dq3cQ='; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>K10 · Muse USB Setup</title>
+  <style>
+:root { color-scheme: light; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; color: #172d32; background: #eef4f2; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(760px, 100%); margin: 48px auto; padding: 0 24px; }
+.eyebrow { color: #456e62; font-size: 12px; font-weight: 650; letter-spacing: 2px; }
+h1 { font-size: clamp(28px, 5vw, 40px); letter-spacing: -1px; margin: 12px 0 18px; }
+h2 { font-size: 20px; margin: 0 0 14px; }
+p, footer { line-height: 1.8; }
+.lead { font-size: 17px; color: #425960; margin-bottom: 32px; }
+.card { padding: 26px; margin: 18px 0; background: white; border: 1px solid #d7e3df; border-radius: 18px; }
+.card p { margin: 12px 0 20px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+button { font: inherit; font-weight: 600; border: 1px solid transparent; border-radius: 9px; background: #185c4e; color: white; padding: 12px 20px; cursor: pointer; }
+button.secondary { background: #f2f6f4; color: #24554b; border-color: #d4e1db; }
+button.danger { color: #9b3232; background: #fff4f4; border-color: #efd2d2; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #8dbeb0; outline-offset: 3px; }
+label { display: block; font-weight: 600; margin: 20px 0 8px; }
+input, select { width: 100%; padding: 13px; font: 16px ui-monospace, monospace; border: 1px solid #bccfc7; border-radius: 8px; }
+.detail { font-size: 14px; color: #536d66; overflow-wrap: anywhere; }
+a { color: #185c4e; text-underline-offset: 3px; }
+summary { cursor: pointer; font-weight: 600; }
+#notice { position: sticky; bottom: 12px; border: 1px solid #cadcd4; padding: 14px 18px; background: #e1efe8; border-radius: 12px; }
+#notice.error { color: #8a2c2c; background: #fff1f1; border-color: #ebcccc; }
+footer { font-size: 13px; color: #64776f; padding: 12px 0 24px; }
+@media (max-width: 520px) { main { margin-top: 28px; padding: 0 16px; } .card { padding: 20px; } button { flex-grow: 1; } }
+</style>
+</head>
+<body>
+  <main>
+    <span class="eyebrow">UNIHIKER K10 / MUSE GADGETS</span>
+    <h1>Connect your K10 to Muse</h1>
+    <p class="lead">Set up Muse and optional voice replies over USB.</p>
+    <section class="card" aria-labelledby="connection-heading">
+      <h2 id="connection-heading">1 · Connect your device</h2>
+      <p>Connect K10 with a USB data cable and open this page in Chrome or Edge on your computer.</p>
+      <p>For first-time setup, connect when the screen says <strong>Set SDK Token first.</strong> If your device is already set up, select <strong>USB mode</strong> in its menu first. Restart K10 to leave USB mode.</p>
+      <div class="actions"><button id="connect">Connect K10</button><button id="disconnect" class="secondary" disabled>Disconnect</button><button id="status" class="secondary" disabled>Refresh status</button><button id="restart" class="secondary" disabled>Restart device</button></div>
+      <p id="device" class="detail">Not connected</p>
+      <details><summary>Can't connect?</summary><p>Close other pages or serial tools connected to K10, then try again. If you just flashed the firmware, release BOOT and press RESET once.</p></details>
+    </section>
+    <form id="config-form" autocomplete="off" novalidate>
+      <section class="card" aria-labelledby="token-heading">
+        <h2 id="token-heading">2 · SDK Token</h2>
+        <p>Get your token from Account → SDK tokens at <a href="https://gadgets.muse.ai" target="_blank" rel="noopener noreferrer">gadgets.muse.ai</a>. It starts with <code>mgst_</code>.</p>
+        <label for="token">Your SDK Token</label>
+        <input id="token" name="sdk-token" type="password" autocomplete="off" spellcheck="false" autocapitalize="none" maxlength="48" placeholder="mgst_…" disabled aria-describedby="privacy">
+        <p id="privacy" class="detail">Your token is saved only on K10, never uploaded or stored in your browser. Leave this blank to keep an existing token.</p>
+        <p id="configuration" class="detail">Connect to check your settings.</p>
+      </section>
+      <section class="card" aria-labelledby="tts-heading">
+        <h2 id="tts-heading">3 · Voice replies (optional)</h2>
+        <p>Add a <a href="https://play.cartesia.ai/keys" target="_blank" rel="noopener noreferrer">Cartesia API Key</a> to have K10 read Muse's replies aloud. Skip this during first-time setup for text-only replies.</p>
+        <label for="tts-key">Cartesia API Key</label>
+        <input id="tts-key" type="password" autocomplete="off" spellcheck="false" autocapitalize="none" maxlength="255" placeholder="Enter your own API Key" disabled aria-describedby="tts-key-help">
+        <p id="tts-key-help" class="detail">Leave this blank to keep existing voice settings. Enter your key again to change the voice or language.</p>
+        <label for="tts-voice">Voice ID (you can keep the default voice)</label>
+        <input id="tts-voice" type="text" value="db6b0ed5-d5d3-463d-ae85-518a07d3c2b4" maxlength="36" spellcheck="false" disabled required>
+        <label for="tts-language">Reply language</label>
+        <select id="tts-language"><option value="en" selected>English</option><option value="zh">Chinese</option><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ja">Japanese</option><option value="ko">Korean</option><option value="pt">Portuguese</option><option value="it">Italian</option></select>
+        <p class="detail">Match Reply language to the language Muse uses, and choose a Voice ID that supports it. A mismatch can prevent voice playback. For Chinese replies, select Chinese.</p>
+        <p class="detail">Your key is saved only on K10. Voice replies need internet access, send reply text to Cartesia, and use your service credits.</p>
+        <div class="actions"><button id="tts-clear" type="button" class="secondary" disabled>Disable voice replies</button><button id="tts-test" type="button" class="secondary" disabled>Test voice</button></div>
+        <p class="detail">To test saved voice settings, restart K10, enter USB mode again, and reconnect to this page.</p>
+        <p id="tts-configuration" class="detail">Connect to check voice settings.</p>
+      </section>
+    </form>
+    <details class="card">
+      <summary>Clear settings or switch accounts</summary>
+      <p>Clearing only the SDK Token takes effect after a restart. Pairing, Wi-Fi, and voice settings are kept.</p>
+      <p>Before switching accounts or giving the device to someone else, clear all user settings and remove the old device in the Muse app. This also clears Wi-Fi and your Cartesia key, so you will need to set up K10 again.</p>
+      <div class="actions"><button id="clear" class="secondary" disabled>Clear SDK Token only</button><button id="factory" class="danger" disabled>Clear all user settings</button></div>
+    </details>
+    <section class="card" aria-label="Save settings">
+      <p>Save the SDK Token and voice settings entered above together. K10 restarts after everything is saved. For first-time setup, enable Developer mode in the Muse app, add the device, and set up Wi-Fi.</p>
+      <button id="save" type="submit" form="config-form" disabled>Save all settings</button>
+    </section>
+    <p id="notice" role="status" aria-live="polite">Ready to connect.</p>
+    <footer>After setup, you can close this page and disconnect USB. To change settings later, select USB mode in K10's menu.</footer>
+  </main>
+<script>
+(() => {
+"use strict";
+function validToken(token) {
+  return typeof token === 'string' && /^mgst_[A-Za-z0-9_-]{42}[AEIMQUYcgkosw048]$/.test(token);
+}
+
+function validTtsConfig(config) {
+  return !!config && typeof config.api_key === 'string' && /^[A-Za-z0-9_-]{16,255}$/.test(config.api_key)
+    && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(config.voice)
+    && /^[a-z]{2}$/.test(config.language);
+}
+
+// Validate every field before the first write; restart only after every ACK.
+async function saveConfiguration(client, { token = '', tts = null }) {
+  const saved = [];
+  try {
+    if (token && !validToken(token)) throw new Error('invalid_token');
+    if (tts && !client.ttsSupported) throw new Error('tts_unsupported');
+    if (tts && !validTtsConfig(tts)) throw new Error('invalid_tts');
+    if (!token && !tts) throw new Error('no_changes');
+    if (token) {
+      const pending = client.request('save', token); token = '';
+      await pending; saved.push('SDK Token');
+    }
+    if (tts) {
+      const pending = client.request('tts.save', tts); tts.api_key = '';
+      await pending; saved.push('voice settings');
+    }
+    try { await client.request('restart'); }
+    catch (error) { error.restartFailed = true; throw error; }
+    try { await client.disconnect(); } catch { /* Restart was already accepted. */ }
+    return saved;
+  } catch (error) {
+    error.saved = saved;
+    throw error;
+  } finally {
+    token = '';
+    if (tts) tts.api_key = '';
+  }
+}
+
+// This protocol never returns credentials. Non-protocol logs are discarded.
+class SerialClient {
+  constructor(serial, onDisconnect = () => {}, timeoutMs = 45000) {
+    this.serial = serial;
+    this.onDisconnect = onDisconnect;
+    this.timeoutMs = timeoutMs;
+    this.port = null;
+    this.reader = null;
+    this.pending = null;
+    this.counter = 0;
+    this.ttsSupported = false;
+    this.verified = false;
+  }
+
+  async connect() {
+    if (this.port) throw new Error('already_connected');
+    const port = await this.serial.requestPort({ filters: [{ usbVendorId: 0x303a, usbProductId: 0x1001 }] });
+    await port.open({ baudRate: 115200, flowControl: 'none' });
+    // Leave DTR/RTS untouched: the S3 uses CDC control-line transitions to reset.
+    this.port = port;
+    this.readTask = this.readLoop(port);
+    try {
+      const deadline = Date.now() + this.timeoutMs;
+      let status;
+      for (;;) {
+        try { status = await this.request('status'); break; }
+        catch (error) {
+          if (error.message !== 'busy' || Date.now() >= deadline) throw error;
+          // Boot/network work may briefly own the setup gate. No write is retried.
+          await new Promise(resolve => setTimeout(resolve, 1000));
+        }
+      }
+      if (!/UNIHIKER K10/.test(status.board || '')) throw new Error('wrong_board');
+      if (status.runtime_only !== true) throw new Error('private_firmware');
+      this.verified = true;
+      this.ttsSupported = status.tts_supported === true;
+      return status;
+    } catch (error) {
+      await this.disconnect();
+      throw error;
+    }
+  }
+
+  abort(error) {
+    if (this.pending) {
+      const pending = this.pending;
+      this.pending = null;
+      clearTimeout(pending.timer);
+      pending.reject(new Error(error));
+    }
+  }
+
+  acceptLine(line) {
+    if (!line.startsWith('@sdk.config ')) return;
+    let response;
+    try { response = JSON.parse(line.slice(12)); } catch { return; }
+    if (response.v !== 1 || !this.pending || response.id !== this.pending.id ||
+        typeof response.ok !== 'boolean') return;
+    const pending = this.pending;
+    this.pending = null;
+    clearTimeout(pending.timer);
+    if (response.ok) pending.resolve(response);
+    else pending.reject(new Error(['busy', 'invalid_token', 'invalid_request', 'storage_error', 'invalid_tts', 'tts_not_configured', 'wifi_offline', 'restart_required', 'speaker_off'].includes(response.error)
+      ? response.error : 'device_error'));
+  }
+
+  async readLoop(port) {
+    const reader = port.readable.getReader();
+    this.reader = reader;
+    const decoder = new TextDecoder();
+    let buffer = '';
+    try {
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
+        let end;
+        while ((end = buffer.indexOf('\n')) >= 0) {
+          this.acceptLine(buffer.slice(0, end).replace(/\r$/, ''));
+          buffer = buffer.slice(end + 1);
+        }
+        if (buffer.length > 8192) buffer = ''; // Bound camera/log lines.
+      }
+    } catch { /* No raw log or platform error gets displayed. */ }
+    finally {
+      reader.releaseLock();
+      this.reader = null;
+      this.verified = false;
+      this.ttsSupported = false;
+      if (this.port === port) this.port = null;
+      this.abort('disconnected');
+      try { await port.close(); } catch { /* USB may already have disappeared. */ }
+      this.onDisconnect();
+    }
+  }
+
+  async request(op, token) {
+    if (!this.port?.writable) throw new Error('disconnected');
+    if (op !== 'status' && !this.verified) throw new Error('wrong_board');
+    if (this.pending) throw new Error('busy');
+    if (op === 'save' && !validToken(token)) throw new Error('invalid_token');
+    if (op.startsWith('tts.') && !this.ttsSupported) throw new Error('tts_unsupported');
+    if (op === 'tts.save' && !validTtsConfig(token)) throw new Error('invalid_tts');
+    const id = `${Date.now().toString(36)}_${++this.counter}`;
+    const fields = op === 'tts.save' ? { api_key: token.api_key, voice: token.voice, language: token.language } : {};
+    let payload = `>sdk.config=${JSON.stringify({ id, op, ...(op === 'save' ? { token } : {}), ...fields })}\n`;
+    fields.api_key = undefined;
+    const port = this.port;
+    const promise = new Promise((resolve, reject) => {
+      this.pending = { id, resolve, reject, timer: setTimeout(() => this.abort('timeout'), this.timeoutMs) };
+    });
+    // Attach a handler immediately: disconnect may happen before writer.write returns.
+    promise.catch(() => {});
+    let writer;
+    try {
+      writer = port.writable.getWriter();
+      // In normal mode the K10 has no RX task; even the OS write may stall.
+      // The protocol deadline must cover the write as well as the reply.
+      await Promise.race([writer.write(new TextEncoder().encode(payload)), promise]);
+    } catch { this.abort('write_error'); }
+    finally { writer?.releaseLock(); payload = ''; token = undefined; }
+    return promise;
+  }
+
+  async disconnect() {
+    this.abort('disconnected');
+    if (this.reader) {
+      try { await this.reader.cancel(); } catch { /* Already gone. */ }
+    }
+    await this.readTask;
+  }
+}
+const $ = id => document.getElementById(id);
+const messages = {
+  busy: 'The device is busy. Please try again shortly.',
+  invalid_token: 'Invalid SDK Token. Copy the complete 48-character token from gadgets.muse.ai.',
+  invalid_request: 'Unable to complete this action. Update the K10 firmware and try again.',
+  storage_error: 'Settings could not be saved. Reconnect and try again.',
+  timeout: 'K10 is not responding. Wait for startup, or enter USB mode if it is already set up. Close other connected pages or serial tools and try again.',
+  disconnected: 'Device disconnected. To continue setup, enter USB mode in the K10 menu and reconnect.',
+  wrong_board: 'UNIHIKER K10 was not detected. Setup has stopped.',
+  private_firmware: 'This firmware does not support web setup. Update the K10 firmware.',
+  write_error: 'USB write failed. Reconnect your device.',
+  invalid_tts: 'Enter a valid Cartesia API Key, 36-character Voice ID, and language.',
+  tts_not_configured: 'Voice is not enabled. Enter your voice settings, choose Save all settings, and reconnect after K10 restarts to test.',
+  tts_unsupported: 'This firmware does not support voice settings. Update the K10 firmware.',
+  wifi_offline: 'K10 is offline. Set up Wi-Fi in the Muse app first.',
+  restart_required: 'Restart K10 to apply the voice settings first.',
+  speaker_off: 'The speaker is off. Enable it in the K10 menu first.',
+  no_changes: 'Enter an SDK Token or voice settings to save.',
+};
+let busy = false;
+let client;
+let deviceStatus;
+function notice(text, error = false) {
+  $('notice').textContent = text;
+  $('notice').classList.toggle('error', error);
+}
+function controls() {
+  const connected = !!client?.verified;
+  $('connect').disabled = busy || connected || !navigator.serial || !isSecureContext;
+  $('disconnect').disabled = busy || !connected;
+  for (const id of ['save', 'clear', 'factory', 'restart', 'status', 'token']) $(id).disabled = busy || !connected;
+  $('tts-language').disabled = busy;
+  for (const id of ['tts-key', 'tts-voice', 'tts-clear', 'tts-test']) $(id).disabled = busy || !connected || !client.ttsSupported;
+}
+function showStatus(status, fillInputs = false) {
+  deviceStatus = status;
+  $('device').textContent = `Connected · ${status.board}`;
+  $('configuration').textContent = status.configured
+    ? (status.restart_required ? 'SDK Token saved. Restart K10 to apply it.' : 'SDK Token is set. You can pair K10 in the Muse app.')
+    : (status.restart_required ? 'SDK Token cleared. Restart K10 to apply the change.' : 'No SDK Token is set.');
+  const voiceStates = { idle: 'Voice replies are enabled.', connecting: 'Connecting to the voice service…', buffering: 'Preparing audio…',
+    playing: 'Playing audio.', done: 'Audio playback finished.', error: 'Voice playback failed. Check your connection, API Key, and service credits.' };
+  $('tts-configuration').textContent = status.tts_supported !== true ? 'This firmware does not support voice settings. Update the K10 firmware.'
+    : status.tts_storage_ok === false ? 'Unable to read voice settings. Save them again.'
+    : status.tts_restart_required ? 'Voice settings changed. Restart K10 to apply them.'
+    : status.tts_configured ? (voiceStates[status.tts_state] || 'Voice replies are enabled.')
+    : 'Voice is off. Replies are shown as text only.';
+  if (fillInputs && status.tts_voice) $('tts-voice').value = status.tts_voice;
+  if (fillInputs && status.tts_language) $('tts-language').value = status.tts_language;
+}
+async function operation(fn) {
+  if (busy) return;
+  busy = true; controls();
+  notice('Communicating with K10. Keep USB connected…');
+  try { await fn(); }
+  catch (error) {
+    notice(error.name === 'NotFoundError' ? 'Device selection cancelled.' : (messages[error.message] || 'Unable to connect. Check the USB data cable and close other connected pages or serial tools.'), true);
+  } finally { busy = false; controls(); }
+}
+client = new SerialClient(navigator.serial, () => {
+  deviceStatus = null;
+  $('device').textContent = 'Device disconnected';
+  $('configuration').textContent = 'Reconnect to check your settings.';
+  $('token').value = '';
+  controls();
+  $('tts-key').value = '';
+  $('tts-configuration').textContent = 'Reconnect to check voice settings.';
+});
+$('connect').onclick = () => operation(async () => {
+  showStatus(await client.connect(), true); notice('Connected to K10.');
+});
+$('disconnect').onclick = () => operation(async () => {
+  await client.disconnect(); notice('Disconnected.');
+});
+$('status').onclick = () => operation(async () => {
+  showStatus(await client.request('status')); notice('Device status updated.');
+});
+$('config-form').onsubmit = event => {
+  event.preventDefault();
+  if (busy || !client.verified) return;
+  let token = $('token').value.trim();
+  let tts = { api_key: $('tts-key').value.trim(), voice: $('tts-voice').value.trim(), language: $('tts-language').value };
+  if (token && !validToken(token)) { notice(messages.invalid_token, true); return; }
+  if (tts.api_key && !validTtsConfig(tts)) { notice(messages.invalid_tts, true); return; }
+  if (!tts.api_key && deviceStatus?.tts_configured &&
+      (tts.voice !== deviceStatus.tts_voice || tts.language !== deviceStatus.tts_language)) {
+    notice('To change the voice or language, enter your Cartesia API Key again, then save all settings.', true);
+    return;
+  }
+  if (!token && !tts.api_key) { notice(messages.no_changes, true); return; }
+  if (!tts.api_key) tts = null;
+  $('token').value = '';
+  $('tts-key').value = '';
+  operation(async () => {
+    const pending = saveConfiguration(client, { token, tts }); token = ''; tts = null;
+    try {
+      const saved = await pending;
+      $('configuration').textContent = 'Your settings have been saved.';
+      notice(`${saved.join(' and ')} saved. K10 is restarting. For first-time setup, enable Developer mode in the Muse app, add K10, and set up Wi-Fi.`);
+    } catch (error) {
+      if (error.restartFailed) {
+        notice('All settings were saved, but the restart could not be confirmed. If K10 has not restarted, press RESET once.', true);
+      } else if (error.saved?.length) {
+        notice(`${error.saved.join(' and ')} saved. The remaining settings could not be confirmed, so no restart was requested. Reconnect, check the status, and save the remaining settings.`, true);
+      } else throw error;
+    }
+  });
+};
+$('restart').onclick = () => operation(async () => {
+  await client.request('restart'); await client.disconnect();
+  notice('K10 is restarting. To continue setup, enter USB mode again and reconnect.');
+});
+$('tts-clear').onclick = () => operation(async () => {
+  showStatus(await client.request('tts.clear')); $('tts-key').value = '';
+  notice('Voice settings cleared. Choose Restart device to apply the change. Pairing and Wi-Fi are kept.');
+});
+$('tts-test').onclick = () => operation(async () => {
+  showStatus(await client.request('tts.test'));
+  notice('Preparing the voice test. Listen to K10, then choose Refresh status to check the result.');
+});
+$('clear').onclick = () => {
+  if (!confirm('Clear the SDK Token on this device? Muse pairing and Wi-Fi will be kept. Restart K10 to apply the change.')) return;
+  operation(async () => { showStatus(await client.request('clear')); notice('SDK Token cleared. Restart K10 to apply the change.'); });
+};
+$('factory').onclick = () => {
+  if (!confirm('Clear the SDK Token, Cartesia key, Muse pairing, and Wi-Fi, then restart? You will need to set up K10 again.')) return;
+  operation(async () => {
+    await client.request('factory'); await client.disconnect();
+    notice('All user settings were cleared and a restart was requested. Reconnect and enter your SDK Token.');
+  });
+};
+if (!isSecureContext) notice('Open this page from an HTTPS website or localhost.', true);
+else if (!navigator.serial) notice('This browser does not support USB serial connections. Use Chrome or Edge on a computer.', true);
+controls();
+})();
+</script>
+</body>
+</html>
