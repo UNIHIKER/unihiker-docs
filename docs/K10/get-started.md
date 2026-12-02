@@ -67,7 +67,7 @@ After burning a programme for the K10 in Mind+ or other IDE, the programme will 
 **Power Supply**<br/>
 
 - Supports power supply via Type-C port, 5V DC.
-- Supports power supply via on-board PH2.0 battery port, 3.0~6.0V DC. Recommend power source: 3.7V Lipo battery or three AA/AAA cells.
+- Supports power supply via on-board PH2.0 battery port, 3.0~4.5V DC. Recommend power source: 3.7V Lipo battery or three AA/AAA cells.
 - Supports power supply via edge connector
 - Supports power supply via expansion board
 
