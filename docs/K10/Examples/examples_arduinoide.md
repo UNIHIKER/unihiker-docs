@@ -35,10 +35,10 @@ void loop() {
 ![image.gif](img/example_mindplus/exampleMindplus1.gif){: width="250px"}
 
 ## **Display-Electronic photo album**
-Format the TF card to FAT32 and install it on K10. Press button A on the K10 to take a picture and button B to display it.<br/>
+Format the microSD card to FAT32 and install it on K10. Press button A on the K10 to take a picture and button B to display it.<br/>
 
 !!! Note 
-    You need a TF card to run this program.
+    You need a microSD card to run this program.
 
 ````c++ title="Electronic photo album"
 #include "unihiker_k10.h"
@@ -353,7 +353,7 @@ void loop() {
 Display screen tilt
 
 !!! Note 
-    A TF card is required to run this example. The arrow pictures need to be stored in the TF card.
+    A microSD card is required to run this example. The arrow pictures need to be stored in the microSD card.
 
 
 ````c++ title="Accelerate sensors"
@@ -510,8 +510,8 @@ void onButtonBPressed() {
 ````
 
 ## **Audio-Record and play**
-Press button A to record 3 seconds of audio and store it to the TF card; press button B to play the recorded audio.<br/>
-Note: TF card is need to run this example
+Press button A to record 3 seconds of audio and store it to the microSD card; press button B to play the recorded audio.<br/>
+Note: You need a microSD card to run this example.
 ````c++ title="Record and play"
 #include "unihiker_k10.h"
 
@@ -699,7 +699,7 @@ void loop() {
 You can generate your own QR code through some free [QR code generation sites](https://www.qr-code-generator.com/). <br/>
 
 !!! Note 
-     Note: TF card is need to run this example. The Album Cover picture also needs to be stored in TF card.
+     Note: You need a microSD card to run this example.. The Album Cover picture also needs to be stored on the microSD card.
 
 
 Below is the "Album cover" QR code we generated

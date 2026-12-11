@@ -75,5 +75,8 @@ while True:
 **Program Effect:**
 ![image.png](img/5_OLED_2864_Display_Screen/1723026261581-748208c2-d665-40de-a0ea-707011099e3d.png)
 
+!!! note "Temporary afterimages"
+    Displaying the same image on this OLED for a long time can leave a temporary afterimage, which can clear after the display is left unused. [Panel datasheet, section 8.5](https://dfimg.dfrobot.com/wiki/18672/DFR0486_ssd1306-oled-display-module_datasheet_v1.0.pdf#page=30)
+
 
 ---

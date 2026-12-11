@@ -46,7 +46,7 @@ The Python IDLE software supports programming through Python code, you can creat
   
 ③ Double-click the 'root' button .
 > Note1: If prompted to enter the access account and password, simply input 'root' as the account and 'dfrobot' as the password.   
-> Note2: "Root" refers to the onboard memory space, while "media" refers to the external storage space. When an SD card or USB drive is connected, it automatically mounts to this directory.  
+> Note2: "Root" refers to the onboard memory space, while "media" refers to the external storage space. When a microSD card or USB drive is connected, it automatically mounts to this directory.<br />
 ![image.png](img/Python IDLE - Python/1715754486933-218ed0b6-a76e-49ff-97ff-2b23d5693acd.png){width=500, style="display:block;margin: 0 auto"}  
   
 ④ Rename the file as 'Hi UNIHIKER.py' and save it .

@@ -148,8 +148,8 @@ while True:
         
 ````
 
-## **On board Sensor - TF card**
-````python title="TF card"
+## **On board Sensor - microSD card**<a id="on-board-sensor-tf-card"></a>
+````python title="microSD card"
 from k10_base import TF_card
 import os
 tf_card = TF_card()

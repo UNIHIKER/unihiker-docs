@@ -35,7 +35,7 @@ The UNIHIKER K10 (hereafter referred to as the K10) is a development and learnin
 ![image.png](img/get-started/getstarted6.png)
 
 !!! Note 
-    To use the play music function in voice recognition mode, prepare a TF card of 32 GB or less, format it as FAT32, and store a music file named `music.wav` on it.
+    To use the play music function in voice recognition mode, prepare a microSD card of 32 GB or less, format it as FAT32, and store a music file named `music.wav` on it.
 
 **Sensor Mode**<br/>
 
@@ -74,18 +74,20 @@ After you upload a program to the K10 in Mind+ or another IDE, the program will 
 !!! Note 
     For safety reasons, the UNIHIKER K10 does not have an integrated battery charging function. This is to prevent damage to the battery or potential safety hazards caused by accidentally connecting a non-rechargeable battery or using a charger with incompatible charging parameters. The K10 can be powered by a battery, but the battery must be charged using an external charger that matches the battery's specifications.
 
-**TF card**<br/>
+**microSD card**<br/>
+The K10 takes a microSD card, also called a TF card (short for TransFlash). The slot is marked **SD card** on the board.
+
 We recommend using genuine SanDisk cards from the DFRobot Store, such as the [32 GB Class 10](https://www.dfrobot.com/product-1715.html) card.
 Using an unknown brand of memory card may cause problems such as card read/write failures and program crashes.
 If you use a memory card of 32 GB or more, you need to format it as FAT32.
 
-#### **K10 as a card reader**<br/>
+#### **K10 as a microSD card reader**<a id="k10-as-a-card-reader"></a><br/>
 
-The K10 can be turned into a card reader by uploading special firmware.
+The K10 can be turned into a microSD card reader by uploading special firmware.
 
 ##### **Software preparation**<br/>
 
-- [K10 card reader firmware](img/get-started/usb_msv_SDspi.bin) 
+- [K10 microSD card reader firmware](img/get-started/usb_msv_SDspi.bin)
 - [Flash download tool](https://dl.espressif.com/public/flash_download_tool.zip)
 
 ##### **Firmware burning**<br/>
@@ -102,7 +104,7 @@ The K10 can be turned into a card reader by uploading special firmware.
 
 - First, click "ERASE" to clear the flash file. After successfully clearing it, click "START" to burn the file.
 
-- After the burning process is complete, press the "RST" reset button on the blank K10 board and insert the TF card. You can access the TF card on your computer in the same way as you would access files on a USB drive.
+- After the burning process is complete, press the "RST" reset button on the blank K10 board and insert the microSD card. You can access the microSD card on your computer in the same way as you would access files on a USB drive.
 
 #### Restoring initial settings
 

@@ -39,8 +39,8 @@ Reason: Due to the large size of the K10 screen, it takes up a large amount of m
 **Q: The board restarts abnormally when using multi-threaded, sub-threaded related blocks.**
 A: Any of the blocks in the "screen" section can not be used under the “ hat block in the sub-thread, and any of the blocks in the “Artificial Intelligence” section except for the blocks related to voice recognition. Blocks in the “Screen Display” section and most blocks in the “AI” section cannot be used inside sub-threads. The only exception is voice recognition blocks.
 
-**Q: When using a TF card with AI-related blocks, the board restarts abnormally.**
-A: TF card abnormality: when K10 initializes some poor quality TF card it will generate an unknown error causing the program to crash when used in combination with the AI function. It is recommended to use 16G/32G memory card from DFRobot official store. You can delete all the blocks related to the TF card first, and then test if the reboot problem still exists, in order to quickly troubleshoot whether it is a TF card problem.
+**Q: When using a microSD card with AI-related blocks, the board restarts abnormally.**
+A: microSD card abnormality: when K10 initializes a poor-quality microSD card, it will generate an unknown error causing the program to crash when used in combination with the AI function. It is recommended to use 16G/32G memory card from DFRobot official store. You can delete all the blocks related to the microSD card first, and then test if the reboot problem still exists, in order to quickly troubleshoot whether it is a microSD card problem.
 
 **Q: The board reboots abnormally when using only the AI-related functions integrated on the board and not using any other extended functions.**
 A: The built-in model file of the board is damaged, click “Restore Device Initial Settings” to burn the preset model for the board again.
@@ -67,7 +67,7 @@ If the issue truly stems from an error in include TFT_eSPI, you will encounter t
 After removing the incorrectly called TFT_eSPI, this issue will be resolved.
 
 ## **Audio**
-Q: When playing wav files from a TF card, the playback sound has a noticeable speedup or the playback sound is garbled.
+Q: When playing wav files from a microSD card, the playback sound has a noticeable speedup or the playback sound is garbled.
 A: WAV audio files must be uncompressed and have two channels.
 WAV files can be exported as stereo channels at this [website](https://cloudconvert.com/mp3-to-wav)
 

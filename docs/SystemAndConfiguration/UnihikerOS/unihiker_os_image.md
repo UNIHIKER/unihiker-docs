@@ -26,7 +26,7 @@
 - Added Wi-Fi connection and software package source settings to the Home menu.
 - Switched the default Python environment to Python 3.12 managed by pyenv.
 - Pre-installed the Mind+ V2 remote desktop service.
-- Added [Recovery mode](./recovery-mode.md). Hold the A button during power-on to enter Recovery, where you can reset the device, update the system from a USB flash drive or microSD (TF) card, and back up or restore user data.
+- Added [Recovery mode](./recovery-mode.md). Hold the A button during power-on to enter Recovery, where you can reset the device, update the system from a USB flash drive or microSD card, and back up or restore user data.
 
 ### **V0.4.2 :**
 

@@ -17,7 +17,7 @@ Before using the UNIHIKER's webpage menu, please ensure that your PC can access 
 
 - Another option is to use the keyboard shortcut Win+R to open the Run window, and enter the same network address to access the shared folder.
 ![](img/5.SMB File Sharing/1720593996858-ec9b2d4d-7106-4142-b430-b19234fbf07b.png)
-- The "root" folder contains the onboard memory space, while the "media" folder contains the external hard drive space (any SD card inserted into the UNIHIKER or hard drive connected via USB will be automatically mounted under this folder).
+- The "root" folder contains the onboard memory space, while the "media" folder contains the external hard drive space (any microSD card inserted into the UNIHIKER or hard drive connected via USB will be automatically mounted under this folder).
 ![](img/5.SMB File Sharing/1720593996909-1df4b0b8-f0a2-4cd0-9c26-4ada70357ab8.png)
 - To open a folder, simply double-click on it. If using the IP address \\10.1.2.3\, you can open it directly. However, if using another address, you may be prompted to enter a username and password. In that case, enter root and dfrobot to access the folder.
 
@@ -36,7 +36,7 @@ Before using the UNIHIKER's webpage menu, please ensure that your PC can access 
 ![](img/5.SMB File Sharing/macsmb2.png)  
 - Then enter smb://UNIHIKER's IP  
 ![](img/5.SMB File Sharing/macsmb3.png)  
-- The "root" folder contains the onboard memory space, while the "media" folder contains the external hard drive space (any SD card inserted into the UNIHIKER or hard drive connected via USB will be automatically mounted under this folder).  
+- The "root" folder contains the onboard memory space, while the "media" folder contains the external hard drive space (any microSD card inserted into the UNIHIKER or hard drive connected via USB will be automatically mounted under this folder).
 ![](img/5.SMB File Sharing/macsmb4.png)  
 
 

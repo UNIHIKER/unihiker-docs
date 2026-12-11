@@ -41,10 +41,10 @@
 ## **On board Sensor - On board RGB light**
 ![mpy](img/example_mpy/mpy14.png)
 
-## **On board Sensor - TF card & UUID**
+## **On board Sensor - microSD card & UUID**<a id="on-board-sensor-tf-card-uuid"></a>
 ![mpy](img/example_mpy/mpy15.png)
 
-## **On board Sensor - Record & Play(Store in TF card)**
+## **On board Sensor - Record & Play(Store on microSD card)**<a id="on-board-sensor-record-playstore-in-tf-card"></a>
 ![mpy](img/example_mpy/mpy16.png)
 
 ## **On board Sensor - Record & Play(Store in K10)**
