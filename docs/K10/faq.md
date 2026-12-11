@@ -1,6 +1,6 @@
 ## **How to code K10 in Mind+**
-**Q: Why can't I find the K10 after installing Mind+?**<br/>
-A: Use Mind+ V1.8.1 or later in offline mode to program the K10.
+**Q: Why can't I find the K10 after downloading Mind+?**<br/>
+A: The K10 is a microcontroller development board and must be programmed in Mind+ offline mode. Use Mind+ version 1.8.1 or later.
 
 **Q: How do I code in Mind+?**<br/>
 A: Please view this [page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/)
@@ -19,9 +19,9 @@ A:
 ![image.png](img/faq/faq3.png) 
 ![image.png](img/faq/faq4.png) 
 
-**Q: Why do I see "spawn ENAMETOOLONG" when uploading to the K10?**<br/>
+**Q: Why does "spawn ENAMETOOLONG" appear after I select the K10 board to upload a program?**<br/>
 ![image.png](img/faq/faq1.png) 
-A: This bug affected the Mind+ public beta and was fixed in the release version. Download Mind+ from [this page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).
+A: This is a bug in the public beta version of Mind+. We've fixed it in the official release. Please download and install Mind+ from [this page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).
 
 **Q: K10 continues to reboot and crash after uploading a program.**
 A: Please select K10 in Mind+ offline mode and click “Restore device initialization settings”.
@@ -68,7 +68,7 @@ After removing the incorrectly called TFT_eSPI, this issue will be resolved.
 
 ## **Audio**
 Q: When playing wav files from a TF card, the playback sound has a noticeable speedup or the playback sound is garbled.
-A: Use uncompressed stereo WAV files.
+A: WAV audio files must be uncompressed and have two channels.
 WAV files can be exported as stereo channels at this [website](https://cloudconvert.com/mp3-to-wav)
 
 Q: When used in conjunction with multi-threading, note playback/audio playback cannot be started again after the thread is stopped.

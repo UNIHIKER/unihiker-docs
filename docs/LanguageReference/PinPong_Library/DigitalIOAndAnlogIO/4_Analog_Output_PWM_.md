@@ -1,5 +1,5 @@
 ### **Description**
-Write a PWM (pulse-width modulation) value to a pin to set its output duty cycle.
+Write a PWM (pulse-width modulation) analog value to the specified pin to control the duty cycle of its PWM output.
 - Generally used for adjusting LED brightness or motor speed.  
 - UNIHIKER supports an 8-channel 10-bit PWM generator, these pins support it: P0, **P2**, P3, **P8,P9,P10**, P16,P21,P22 and P22.  
 > Note: P8 and P2 share one PWM channel, P9 and P10 share one PWM channel, so P8 and P9 can also use PWM, but P2 and P10 cannot be used when they are in use. Also note that P8P9 is a group, P2P10 is a group, only one group can be used at the same time, they cannot be mixed (for example, if P8 or P9 outputs PWM, then P2 or P10 cannot output PWM).  
@@ -36,7 +36,7 @@ There are two ways to output PWM waves, one is using the Pin class, and the othe
 #### 1.4 freq( )
 | **Syntax**          | **PwmObject.freq(i)**         |  
 | :--------------     | :--------------------      |
-| **Description**     | Set the frequency of the PWM output..      |  
+| **Description**     | Set the frequency of the PWM output. |
 | **Parameters**      | **i:**Frequency of the PWM wave.  Below V0.6.0: 30HZ~15,000HZ (15Khz) , V0.6.0 and above: 15HZ ~ 500,000HZ (500Khz)      |  
 | **Return**          | **None     |  
 

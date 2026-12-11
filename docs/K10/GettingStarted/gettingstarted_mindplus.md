@@ -46,7 +46,7 @@ Uploading another program overwrites the factory program. Follow these steps to 
 For more UNIHIKER K10 programming tips for Mind+, please visit [Mind+ Example](../Examples/examples_mindplus.md).
 
 ## **Mind+ Example**
-See the [Mind+ Example](https://www.unihiker.com/wiki/K10/Examples/examples_mindplus/).
+Click the [Mind+ Example](https://www.unihiker.com/wiki/K10/Examples/examples_mindplus/) link.
 
 
 ## **Supported Sensors**

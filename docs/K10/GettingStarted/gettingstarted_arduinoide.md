@@ -50,7 +50,7 @@ In this tutorial, we will guide you through the process of downloading Arduino I
 
 
 ### **Serial Setup**
-The K10 does not route serial output to USB-C by default.<br/>
+Like other ESP32-S3-based development boards, the UNIHIKER K10 does not automatically map its serial output to the USB-C port by default.<br/>
 Enable **Tools->USB CDC on Boot** before uploading Arduino code. Then you can view data in the Serial Monitor.
 ![image.png](img/gettingstarted_arduinoide/IDESDK8.png)
 
@@ -63,4 +63,4 @@ If you do not need to change the pre-installed model, simply select **"None"** f
 ![image.png](img/gettingstarted_arduinoide/IDESDK9.png)
 
 ## **Arduino Example**
-See the [Arduino Example](../Examples/examples_arduinoide.md).
+Click the [Arduino Example](../Examples/examples_arduinoide.md) link.

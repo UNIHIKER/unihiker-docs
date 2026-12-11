@@ -1,5 +1,7 @@
 ## **Project Introduction**
-Optical character recognition (OCR) converts text in images into text you can edit or copy. This project uses a camera and the Python `pytesseract` library to extract text from photos on the UNIHIKER.
+Instead of manually typing out words read from books, you could use the OCR function as a more efficient approach. OCR technology involves converting text from printed materials into digital image information using electronic devices such as scanners or cameras, and then applying text recognition technology to convert the image into computer-readable text using artificial intelligence. In this project, we will connect a camera to the UNIHIKER and utilize the Python pytesseract library to create a text recognition device that can recognize text from photos and output it onto paper.
+
+This project aims to connect a camera to the UNIHIKER and utilize the Python pytesseract library to create a text recognition device that can recognize text from photos and output it onto paper.
 
 ![image.png](img/7_Text_Recognition/1722507989421-99dfa25e-5aea-412c-adc9-28f9e1ee1d62.png){width=300， style="display:block;margin: 0 auto"}
 ## **Hardware Required**
@@ -17,7 +19,7 @@ Tip 2: This folder contains necessary files for license plate recognition, inclu
 
 ![](img/7_Text_Recognition/1721720440221-8030a311-ae9a-4591-8e08-a6e8c2d7aab9.png)
 
-Import OpenCV for image processing and `pytesseract` for text recognition. A callback displays the recognized text on the UNIHIKER screen.
+The first step is to import essential function libraries, including the OpenCV library for image recognition and the pytesseract library for text recognition. Afterward, a callback function is set up to display the recognized text on the UNIHIKER's screen.
 
 The following steps are similar to the DIY camera section in the third chapter of the Advanced Class, with the only difference being the use of the method ShiBieNaRong = pytesseract.image_to_string() for text recognition and extraction after taking photos.
 ```python

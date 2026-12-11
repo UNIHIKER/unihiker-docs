@@ -16,7 +16,7 @@
 | Display                      | 2.8inch 240x320 Colored LCD  ILI9341                                     |
 | Camera                    | 2MP，80°FOV   GC2145              |
 | A, B, RST,BOOT button            | A, B, RST,BOOT button       |
-| MEMS microphones        | 2                        |
+| MEMS MIC                | MEMS MIC x 2             |
 | Speaker                    | Power：2W                          |
 | WS2812 RGB LED              | WS2812 RGB LED x 3         |
 

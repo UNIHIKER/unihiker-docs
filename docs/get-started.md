@@ -2,9 +2,9 @@
 
 Welcome to UNIHIKER! Before you start controlling the world around you, you'll need to set up the software to program your board.
 
-You can use the software below to program the UNIHIKER in Python.
+You can interact with the UNIHIKER in Python using the software below.
 
-If you are new to programming, you can start with the built-in Jupyter Notebook or use Mind+ to program with graphical blocks.
+If you are new to programming, you can start directly with Jupyter Notebook, which eliminates the need to install software. Alternatively, start with Mind+, which allows you to program graphically without writing code.
 
 Select your preferred choice and continue with the quickstart.
 

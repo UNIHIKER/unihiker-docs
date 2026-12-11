@@ -42,7 +42,7 @@
 - Added M10 logo to the cover  
 - Added USB IP reset network function on click  
 - Added language switch quick icon in the menu  
-- Added more parameters to the system information page.
+- Added more parameter displays to the system information page.
 - Updated apt source files  
 - Added v4l-utils library  
 - Updated built-in siotV2 package  

@@ -10,7 +10,7 @@ Download the Thonny application that supports UNIHIKER.
     Thonny does not support Python versions below version 3.8 starting from version 4.x, which may prevent the UNIHIKER from connecting. Please use the link provided to download and install version 3.3.13.  
 
 - [Download Thonny for Windows](https://img.dfrobot.com.cn/wiki/none/49990b1e1e72cb7c95f161be759c86ba.zip).
-- [Download Thonny for Linux and macOS](https://thonny.org/). Version 3.3.13 is recommended for the UNIHIKER.
+- [Download Thonny for Linux and macOS from the official website](https://thonny.org/). Version 3.3.13 is recommended for the UNIHIKER.
 
 ![image.png](img/Thonny - Python/1696923314677-c1bac993-661a-45ca-b763-2453d3a8b857.png)  
   

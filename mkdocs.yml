@@ -338,7 +338,7 @@ nav:
       - Arduino/PlatformIO API List: K10/CodeReference/CodeReference_arduinoide.md
     - 🪄 Playground: 
       - MindPlus Tutorial(Block): K10/Playground/Tutorial(Block).md
-      - Xiaozhi AI Voice and Vision Chatbot with DeepSeek Support: K10/Playground/XiaozhiAI.md
+      - LLM Voice/Visual Chatbot Xiaozhi AI - supports DeepSeek: K10/Playground/XiaozhiAI.md
       - Muse: K10/Playground/muse_unihiker_k10.md
     - 📝Specification: K10/HardwareReference/hardwarereference_specs.md
     - 💾 Reference Download: K10/HardwareReference/hardwarereference_stepschematic.md

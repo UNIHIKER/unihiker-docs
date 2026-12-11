@@ -5,8 +5,8 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 
 !!! Note 
-    Flash the MicroPython firmware to the UNIHIKER K10 before programming it with MicroPython.<br/>
-    The Flash Download Tool runs on Windows only. On macOS or GNU/Linux, use [ESP LAUNCHPAD](https://igrr.github.io/esp-launchpad/).
+    Before using MicroPython to program the UNIHIKER K10, the MicroPython firmware has to be uploaded to the board.<br/>
+    The Flash Download Tool currently supports Windows only. macOS and GNU/Linux users can flash firmware using [ESP LAUNCHPAD](https://igrr.github.io/esp-launchpad/).
 
     For users who prefer block-based programming, we recommend using Mind+ V2 to flash the MicroPython firmware.
     For users who prefer other MicroPython code editors, we recommend using the Flash Download Tool or ESP LAUNCHPAD to flash the MicroPython firmware.
@@ -14,7 +14,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 ### **Flash MicroPython Firmware on Windows via Mind+ V2**
 !!! Note 
-    In firmware version 0.9.8, AI features such as face recognition, cat and dog recognition, and QR code recognition use significant hardware resources. This version does not support using AI features and Wi-Fi at the same time.
+    In the current version (0.9.8), AI features such as facial recognition, cat/dog recognition, and QR code recognition consume significant hardware resources. Therefore, simultaneous use of AI and Wi-Fi functionality is not supported at this time.
 #### **Download**
 | **Download** |  |
 | --- | --- |
@@ -46,7 +46,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 - Select the firmware and fill up the address with 0x00, then click on √.<br/>![image.png](img/gettingstarted_mpy/flashdownload2.png)
 
 - Press and hold the BOOT button on the back of K10, connect the board to the computer and select the corresponding port in the software.<br/>
-- Click "ERASE" to clear the flash memory. When the erase finishes, click "START" to flash the firmware.<br/>
+- First, click "ERASE" to clear the flash. After the erase succeeds, click "START" to flash the firmware.<br/>
 - Press the RST reset button on the K10 board after the flash is completed.<br/>
 
 ### **Flash MicroPython Firmware on Mac/GNU Linux**
@@ -54,7 +54,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 - Press and hold the BOOT button on the back of K10, connect the board to your Mac/PC then release BOOT button.
 - Click "connect" to choose the port.
 ![image.png](img/gettingstarted_mpy/flashdownload3.png)
-- Enter the "DIY" page and select the `.bin` firmware file you downloaded from Google Drive.
+- Open the "DIY" page and choose the `.bin` firmware file you downloaded from Google Drive.
 - Set the flash address to `0x00`.
 - Click "Program" to flash firmware.
 ![image.png](img/gettingstarted_mpy/flashdownload4.png)
@@ -104,10 +104,10 @@ while True:
 ![image.png](img/gettingstarted_mpy/Thonny5.png)
 
 ## **MicroPython Example**
-See the [MicroPython Block Example](../Examples/examples_mpy_block.md) or [MicroPython Example](../Examples/examples_mpy.md).
+Click either the [MicroPython Block Example](../Examples/examples_mpy_block.md) link or the [MicroPython Example](../Examples/examples_mpy.md) link.
 
 ## **Flash back to Arduino C firmware**
-The K10 ships with Arduino C firmware for use with Mind+ or Arduino IDE. Use one of the methods below to restore it after using MicroPython.<br/>
+The original firmware for the K10 is Arduino C firmware, which supports development in Arduino environments such as Mind+ and the Arduino IDE. If you want to switch back to Arduino development after using MicroPython, you can use either of the following methods to flash the Arduino C firmware.<br/>
 **Method 1**<br/>
 Restore the device to the factory Arduino firmware in [Mind+ V1](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).<br/>
 
@@ -117,10 +117,10 @@ Or click on erase after the K10 is connected to Mind+ V2.
 ![image.png](img/gettingstarted_mpy/Restore3.png)
 
 !!! Note 
-    Mind+ is currently available for Windows only.
+    Mind+ is available for Windows only at the moment.
 
 **Method 2**<br/>
-On macOS or GNU/Linux, you can restore the Arduino C firmware using the Arduino IDE.
+On macOS or GNU/Linux, users can flash the Arduino C firmware back onto the K10 using the Arduino IDE.
 
 - Download and configure Arduino IDE by following [this tutorial](../GettingStarted/gettingstarted_arduinoide.md).<br/>
 - Choose the model as "EN".

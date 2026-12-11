@@ -4,7 +4,7 @@ In this tutorial, we will guide you through the entire process of downloading, i
 ![platformio](img/gettingstarted_platformio/Platformio.png)
 
 ## **Download Code Editor**
-You can install PlatformIO in an IDE such as CLion or VS Code. This tutorial shows how to configure it in both.
+PlatformIO is typically installed via a code editor or IDE like CLion or VSCode. This tutorial will show how to configure PlatformIO in these two IDEs.
 If you are using another IDE, please refer to [this document](https://docs.platformio.org/en/latest/integration/ide/index.html) to learn how to configure PlatformIO in your IDE.
 
 | **Download** |  |
@@ -59,7 +59,7 @@ Open **File > Settings.. > Plugins** and go to the "Marketplace" tab. Search for
         ````
 
 6. **Run** this test code on Unihiker K10
-    - When the SDK download finishes, PlatformIO in CLion is ready to use.
+    - Once the SDK download is complete, PlatformIO in CLion is ready to go.
     - Open ``main.cpp`` file from ``src`` folder and replace its contents with the next:
 
     ````c++ title="Hello Unihiker"
@@ -175,9 +175,9 @@ void loop() {
 
 
 ### Serial Setup
-The K10 does not route serial output to USB-C by default.<br/>
-The first project already includes these serial settings. For subsequent projects, add the settings to `platformio.ini` manually.<br/>
-Before uploading your code, add the following settings to the end of `platformio.ini`. You can then see serial output in the Serial Monitor.<br/>
+Like other ESP32-S3-based development boards, the UNIHIKER K10 does not automatically map its serial output to the USB-C port by default.<br/>
+We have already included the serial port mapping in the ``platformio.ini`` file above. Starting with the second project, the serial port settings in ``platformio.ini`` need to be set up manually.<br/>
+Before uploading the code, please copy and paste the following serial port settings at the end of ``platformio.ini``. You can then see your code's serial output in the Serial Monitor.<br/>
 
 ````bash title="platformio.ini"
 build_flags = 
@@ -190,4 +190,4 @@ The ``platformio.ini`` should look like this:
 ![serialsetup](img/gettingstarted_platformio/serialsetup.png)
 
 ## **PlatformIO Example**<a id="platform-io-example"></a>
-See the [PlatformIO Example](../Examples/examples_arduinoide.md).
+Click the [PlatformIO Example](../Examples/examples_arduinoide.md) link.

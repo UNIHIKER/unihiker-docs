@@ -22,7 +22,7 @@ xiaozhi-esp32 is an open-source ESPIDF project, since the configuration process 
 ![image.png](../GettingStarted/img/gettingstarted_mpy/flashdownload2.png){: width="400px"}
 
 - Press and hold the BOOT button on the back of K10, connect the board to the computer via a USB-C cable and release the BOOT button. Then select the corresponding port in the software.<br/>
-- Click "ERASE" to clear the flash memory. When the erase finishes, click "START" to flash the firmware.<br/>
+- First, click "ERASE" to clear the flash. After the erase succeeds, click "START" to flash the firmware.<br/>
 - Press the RST reset button on the K10 board after the flash is completed.<br/>
 
 ## **Flash Firmware on Mac/GNU Linux**
@@ -41,12 +41,12 @@ After successfully flash the firmware, press the RST button on the back of K10.
 The K10 will first enter the Wi-Fi configuration mode.<br/>
 ![image.png](img/xiaozhi/wifiConfig.png){: width="400px"}
 
-Connect your computer or phone to the Xiaozhi hotspot. Enter your Wi-Fi network name (SSID) and password to connect Xiaozhi to the internet.
-The K10 supports 2.4 GHz Wi-Fi.<br/>
+Now use your PC or phone to connect to the Xiaozhi hotspot. Then configure the Wi-Fi SSID and password to let Xiaozhi connect to the Internet.
+The K10 can connect only to 2.4 GHz Wi-Fi.<br/>
 ![image.png](img/xiaozhi/wifiConfig1.png){: width="400px"}
 
-Once the K10 connects to Wi-Fi, it reboots in 3 seconds.
-A six-digit device code then appears on the K10 screen.<br/>
+Once the K10 successfully connects to Wi-Fi, it will reboot in 3 seconds.
+A six-digit device code will then show up on the K10 screen.<br/>
 ![image.png](img/xiaozhi/wifiConfig2.png){: width="400px"}
 
 Then you can go the xiaozhi configuration site to config the language model and speaker.
@@ -58,13 +58,13 @@ Click on the console:<br/>
 Register a xiaozhi account using your mobile phone number.<br/>
 ![image.png](img/xiaozhi/xiaozhime1.png){: width="700px"}
 
-In the console, add a device and enter the device code shown on the K10.<br/>
+After entering the console, add the device and enter the device code shown on the K10 display.<br/>
 ![image.png](img/xiaozhi/xiaozhime2.png)
 
 So far, xiaozhi has been successfully deployed on UNIHIKER K10.
 You can enter the Configure Role screen to change xiaozhi's role.
 We recommend using the following settings to call the Deepseek model and limit the language to English.
-Restart Xiaozhi every time you change the speaker role.<br/>
+Remember to restart Xiaozhi every time you configure the speaker role.<br/>
 ![image.png](img/xiaozhi/xiaozhime3.png)
 
 # Wake up your AI friend and do some small talk

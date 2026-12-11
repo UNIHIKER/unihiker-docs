@@ -67,7 +67,7 @@ while True:
 
 
 ---  
-**Congratulations, you have successfully implemented programming control for the UNIHIKER. You can now try the projects below or learn more about the UNIHIKER. Have fun exploring and learning!**
+**Congratulations, you have successfully programmed in Jupyter Notebook using the UNIHIKER! Now, you can explore exciting projects or delve deeper into the intricacies of UNIHIKER. The possibilities are endless with UNIHIKER. Have fun exploring and learning!**
 
 **1. Discover more programming exercises: [Examples](../Examples/PythonCodingExamples/index.md)**  
 **2. Explore Python libraries related to UNIHIKER: [Reference](../LanguageReference/UNIHIKER_Library/index.md)**  
