@@ -8,20 +8,20 @@
 
 ## **Case**
 [Purchase this case from DFRobot store](https://www.dfrobot.com/product-3004.html)<br/>
-DFRobot official design case, a M3*5 screw is need to fix the case to the K10 board, the case expose all the interfaces of the K10.<br/>
+This DFRobot case leaves all K10 interfaces accessible. Use an M3 × 5 mm screw to secure the case to the board.<br/>
 [UNIHIKER K10 case——designed by DFRobot](https://dfimg.dfrobot.com/62b2fb5caa613609f271523c/wiki/dd231e44c83eacf7ad601ce01b386718.zip) 
 ![image.png](img/hardwarereference_onboard/onboard3.png) 
 
-## **Factory Programme**
-After uploading other programmes, the factory programme will be overwritten, if you want to re-experience the factory programme, you can follow the process below:<br/>
+## **Factory Program**<a id="factory-programme"></a>
+Uploading another program overwrites the factory program. Follow these steps to restore it.<br/>
 
 - Connect K10 to your PC and open "Mind+". Be sure that Mind+ is in the English mode.<br/>
 - Select UNIHIKER K10 in extension——>board.<br/>
 ![image.png](img/hardwarereference_onboard/onboard7.png) 
 - Connect the K10, then restore device initial setting. The recovery process may take 3~5 minutes<br/>
 ![image.png](img/hardwarereference_onboard/onboard8.png) 
-- Download [factory programme](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/90d9a709be69b96c37cadd2af0337b0e.zip)<br/>
-- Unzip the programme and open it with Notepad/VSCode etc. and copy the entire contents.<br/>
+- Download the [factory program](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/90d9a709be69b96c37cadd2af0337b0e.zip)<br/>
+- Extract the archive, open the program in a text editor such as Notepad or VS Code, and copy its contents.<br/>
 - Paste it into the manual editing area of Mind+.<br/>
 ![image.png](../img/get-started/getstarted5.png)<br/>
 - Select the K10 and upload the code.<br/>

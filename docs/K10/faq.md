@@ -1,12 +1,12 @@
 ## **How to code K10 in Mind+**
-**Q: Can't find K10 after downloading the Mind+**<br/>
-A: The K10 is a microcontroller dev board and must be programmed in Mind+ offline mode, and the version of Mind should be 1.8.1 or above.
+**Q: Why can't I find the K10 after installing Mind+?**<br/>
+A: Use Mind+ V1.8.1 or later in offline mode to program the K10.
 
 **Q: How do I code in Mind+?**<br/>
 A: Please view this [page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/)
 
 
-## **Windows 7 can not connnect to the K10**
+## **Windows 7 cannot connect to the K10**<a id="windows-7-can-not-connnect-to-the-k10"></a>
 **Q: I can't find the port number of K10 in offline mode. Do I need to install the driver?**<br/>
 A: 
 
@@ -19,9 +19,9 @@ A:
 ![image.png](img/faq/faq3.png) 
 ![image.png](img/faq/faq4.png) 
 
-**Q: After selecting the K10 board to uploading the following error message appears: spawn ENAMETOOLONG.**<br/>
+**Q: Why do I see "spawn ENAMETOOLONG" when uploading to the K10?**<br/>
 ![image.png](img/faq/faq1.png) 
-A: This is a bug in the public beta version of Mind+, we've fixed it in the formal release. Please download and install the Mind+ through [this page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).
+A: This bug affected the Mind+ public beta and was fixed in the release version. Download Mind+ from [this page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).
 
 **Q: K10 continues to reboot and crash after uploading a program.**
 A: Please select K10 in Mind+ offline mode and click “Restore device initialization settings”.
@@ -68,13 +68,13 @@ After removing the incorrectly called TFT_eSPI, this issue will be resolved.
 
 ## **Audio**
 Q: When playing wav files from a TF card, the playback sound has a noticeable speedup or the playback sound is garbled.
-A: Wav file exception, the wav audio need to be uncompressed dual-channel files.
+A: Use uncompressed stereo WAV files.
 WAV files can be exported as stereo channels at this [website](https://cloudconvert.com/mp3-to-wav)
 
 Q: When used in conjunction with multi-threading, note playback/audio playback cannot be started again after the thread is stopped.
 A: When playing notes/audio in a subthread, the subthread cannot be stopped during playback, otherwise the notes will not be played when the thread is started again.
 
-## **WiFi**
+## **Wi-Fi**<a id="wifi"></a>
 Q: K10 unable to connect to the hotspot on the UNIHIKER M10.
 A: UNIHIKER M10 must have the OS of version 0.3.7 or above, and then switch the mode to WPA2 in "5-Switch Wireless Hotspot Mode".
 [UNIHIKER M10 install OS tutorial](https://www.unihiker.com/wiki/SystemAndConfiguration/UnihikerOS/)

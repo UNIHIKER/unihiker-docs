@@ -76,7 +76,7 @@ Pedo meter:<br/>
 ![image.png](img/example_mindplus/exampleMindplus24.png){: width="250px"}
 ![image.gif](img/example_mindplus/exampleMindplus24.gif){: width="250px"}
 
-## **Audio-Play build-in music**
+## **Audio-Play built-in music**<a id="audio-play-build-in-music"></a>
 Press button A to play the music “BIRTHDAY” in the background; press button B to play the alphabet song (1155661)<br/>
 ![image.png](img/example_mindplus/exampleMindplus25.png) 
 

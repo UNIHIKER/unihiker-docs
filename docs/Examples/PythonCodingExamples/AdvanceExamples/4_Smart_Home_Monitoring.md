@@ -89,7 +89,7 @@ while(cap.isOpened()):  # When the camera is turned on
             break
 
 cap.release()  # Release usb camera.
-cv2.destroyAllWindows()  # Destory all windows created by opencv. 
+cv2.destroyAllWindows()  # Destroy all windows created by OpenCV.
 ```
 ## **Demo Effect**
 ![image.png](img/4_Smart_Home_Monitoring/1722491962521-5fe98458-c72e-4065-9134-ff7c8826940e.png){width=270} 

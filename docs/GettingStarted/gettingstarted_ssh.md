@@ -13,7 +13,7 @@ SSH is a method for remotely connecting to UNIHIKER, allowing us to write progra
 
 
 
-## **PuTTY -- For Linux & MacOS & Windows**
+## **PuTTY -- For Linux & macOS & Windows**
 ### **Downloading and Installing the PuTTY**
 In this tutorial, we will demonstrate how to download and install PuTTY on your computer.  
 
@@ -22,7 +22,7 @@ PuTTY is an open-source, free network remote login tool that can be used on Wind
 #### Download and Install the Software
 - Linux -  Open a terminal, then enter ```sudo apt-get install putty``` to install the Putty software.  
 - Windows - After downloading the appropriate Windows Installer software for your system from [the official PuTTY website](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html), you can install it directly.
-- MacOS X - Open a terminal, then enter ```brew install putty``` to install the Putty software.  
+- On macOS, open Terminal and run `brew install putty` to install PuTTY.
 ![image.png](img/SSH Tools - Python/1718788581726-050515bb-59d2-4e59-9fbc-f2ca668c5d81.png)
 ### **Starting up the UNIHIKER**
 #### Connect the UNIHIKER
@@ -51,7 +51,7 @@ Upon successful connection, you can enter 'ls' to list the files within the boar
 You may enter ```touch Hi_UNIHIKER.py``` to create a new file named "Hi_UNIHIKER.py" .
 
 (3) Program the Python file 
-After creating the file, you may first enter ```vim Hi_UNIHIKER.py``` to open the file "Hi_UNIHIKER.py" ,and then enter ```i```. You can insert this code into the code editing area. Here's a code snippet that will display "HI UNIHIKER" on the screen.And after finishing the porgramming,you can press "ESC" and enter ```:wq!``` so that you can save and exit.
+Open the file with `vim Hi_UNIHIKER.py` and press `i` to enter insert mode. Paste the example below to display "HI UNIHIKER" on the screen. Press Esc, then enter `:wq!` to save and exit.
 ```python
 from unihiker import GUI
 import time
@@ -174,5 +174,5 @@ After running the code, the board will execute it, and you can observe the runni
 
 
 
-## **Terminal -- For MacOS**
+## **Terminal -- For macOS**
 The Terminal application on macOS comes with a built-in SSH client that can directly implement SSH remote connections. You just need to enter the following command in Terminal: ```ssh root@10.1.2.3```. This command will initiate an SSH connection to UNIHIKER using the default IP address and username.  

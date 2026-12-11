@@ -12,8 +12,8 @@ xiaozhi-esp32 is an open-source ESPIDF project, since the configuration process 
 | **Download** |  |
 | --- | --- |
 | **XiaoZhi firmware:** | [Google Drive Download(V2.1.0)](https://drive.google.com/file/d/1gfMXDKILogG0-xQ2x0tiVAcgxpM75MeW/view?usp=sharing) |
-| **Flash Download Tool(Only support windows):** | [Click to download](https://dl.espressif.com/public/flash_download_tool.zip) |
-| **ESP LaunchPad(Web Tool For Windows/MacOS/GNU Linux):** | [Click to visit](https://igrr.github.io/esp-launchpad/) |
+| **Flash Download Tool (Windows only):** | [Click to download](https://dl.espressif.com/public/flash_download_tool.zip) |
+| **ESP LaunchPad (web tool for Windows, macOS, and GNU/Linux):** | [Click to visit](https://igrr.github.io/esp-launchpad/) |
 
 ## **Flash Firmware on Windows**
 - Click to open the Flash Download Tool, then choose the ESP32-S3.<br/>![image.png](../GettingStarted/img/gettingstarted_mpy/flashdownload1.png)
@@ -22,7 +22,7 @@ xiaozhi-esp32 is an open-source ESPIDF project, since the configuration process 
 ![image.png](../GettingStarted/img/gettingstarted_mpy/flashdownload2.png){: width="400px"}
 
 - Press and hold the BOOT button on the back of K10, connect the board to the computer via a USB-C cable and release the BOOT button. Then select the corresponding port in the software.<br/>
-- First click "ERASE" to clear the flsh, and then click "START" to flash the firmware after ERASE step is successful.<br/>
+- Click "ERASE" to clear the flash memory. When the erase finishes, click "START" to flash the firmware.<br/>
 - Press the RST reset button on the K10 board after the flash is completed.<br/>
 
 ## **Flash Firmware on Mac/GNU Linux**
@@ -41,12 +41,12 @@ After successfully flash the firmware, press the RST button on the back of K10.
 The K10 will first enter the Wi-Fi configuration mode.<br/>
 ![image.png](img/xiaozhi/wifiConfig.png){: width="400px"}
 
-Now use your PC or phone the connect the hotspot of xiaozhi. Then config the Wi-Fi SSID and password to let xiaozhi connect to the Internet.
-The K10 could only connect the 2.4GHz Wi-Fi.<br/>
+Connect your computer or phone to the Xiaozhi hotspot. Enter your Wi-Fi network name (SSID) and password to connect Xiaozhi to the internet.
+The K10 supports 2.4 GHz Wi-Fi.<br/>
 ![image.png](img/xiaozhi/wifiConfig1.png){: width="400px"}
 
-Once the Wi-Fi is successfully connected, the K10 will reboot in 3 second.
-And the a six-digit device code will show up on the screen of K10.<br/>
+Once the K10 connects to Wi-Fi, it reboots in 3 seconds.
+A six-digit device code then appears on the K10 screen.<br/>
 ![image.png](img/xiaozhi/wifiConfig2.png){: width="400px"}
 
 Then you can go the xiaozhi configuration site to config the language model and speaker.
@@ -58,13 +58,13 @@ Click on the console:<br/>
 Register a xiaozhi account using your mobile phone number.<br/>
 ![image.png](img/xiaozhi/xiaozhime1.png){: width="700px"}
 
-After enter the console, then add device and enter the device code now on the K10 display.<br/>
+In the console, add a device and enter the device code shown on the K10.<br/>
 ![image.png](img/xiaozhi/xiaozhime2.png)
 
 So far, xiaozhi has been successfully deployed on UNIHIKER K10.
 You can enter the Configure Role screen to change xiaozhi's role.
 We recommend using the following settings to call the Deepseek model and limit the language to English.
-But to remember to restart xiaozhi everytime you config the speaker role.<br/>
+Restart Xiaozhi every time you change the speaker role.<br/>
 ![image.png](img/xiaozhi/xiaozhime3.png)
 
 # Wake up your AI friend and do some small talk

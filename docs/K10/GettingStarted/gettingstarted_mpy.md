@@ -5,8 +5,8 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 
 !!! Note 
-    Before using micropython to program the UNIHIKER K10, the Micropython firmware has to be uploaded into the UNIHIKER K10.<br/>
-    Flash Download Tool now only support on Windows. MacOS/GNU Linux user can flash firmware by [ESP LAUNCHPAD](https://igrr.github.io/esp-launchpad/).
+    Flash the MicroPython firmware to the UNIHIKER K10 before programming it with MicroPython.<br/>
+    The Flash Download Tool runs on Windows only. On macOS or GNU/Linux, use [ESP LAUNCHPAD](https://igrr.github.io/esp-launchpad/).
 
     For users who prefer block-based programming, we recommend using Mind+ V2 to flash the MicroPython firmware.
     For users who prefer other MicroPython code editors, we recommend using the Flash Download Tool or ESP LAUNCHPAD to flash the MicroPython firmware.
@@ -14,7 +14,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 ### **Flash MicroPython Firmware on Windows via Mind+ V2**
 !!! Note 
-    The current version (0.9.8) of AI features—including facial recognition, cat/dog recognition, and QR code recognition consumes significant hardware resources. Therefore, simultaneous use of AI and WiFi functionality is not supported at this time.
+    In firmware version 0.9.8, AI features such as face recognition, cat and dog recognition, and QR code recognition use significant hardware resources. This version does not support using AI features and Wi-Fi at the same time.
 #### **Download**
 | **Download** |  |
 | --- | --- |
@@ -38,15 +38,15 @@ In this tutorial, we will guide you through the process of downloading and insta
 | **Download** |  |
 | --- | --- |
 | **MicroPython Firmware:** | [Google Drive Download(0.9.8)](https://drive.google.com/file/d/14d7ziQHWjk0BLEEK1jS4lcNuRWWqhiTP/view?usp=drive_link)<br/>[Google Drive Download(V0.9.2)](https://drive.google.com/file/d/1KAQAJJqcSX-ypoEthFkJ0ItVk6Jy7bOx/view?usp=drive_link)<br/>[Google Drive Download(V0.5)](https://drive.google.com/file/d/1jzlGrbEmur0Sg263MxGxotl6H2WHMf41/view?usp=drive_link) |
-| **Flash Download Tool(Only support windows):** | [Click to download](https://dl.espressif.com/public/flash_download_tool.zip) |
-| **ESP LaunchPad(Web Tool For All OS):** | [Click to visit](https://igrr.github.io/esp-launchpad/) |
+| **Flash Download Tool (Windows only):** | [Click to download](https://dl.espressif.com/public/flash_download_tool.zip) |
+| **ESP LaunchPad (web tool for all operating systems):** | [Click to visit](https://igrr.github.io/esp-launchpad/) |
 | **Thonny** | [Click to download](https://thonny.org/) |
 - Click to open the Flash Download Tool, then choose the ESP32-S3.<br/>![image.png](img/gettingstarted_mpy/flashdownload1.png)
 
 - Select the firmware and fill up the address with 0x00, then click on √.<br/>![image.png](img/gettingstarted_mpy/flashdownload2.png)
 
 - Press and hold the BOOT button on the back of K10, connect the board to the computer and select the corresponding port in the software.<br/>
-- First click "ERASE" to clear the flsh, and then click "START" to flash the firmware after ERASE step is successful.<br/>
+- Click "ERASE" to clear the flash memory. When the erase finishes, click "START" to flash the firmware.<br/>
 - Press the RST reset button on the K10 board after the flash is completed.<br/>
 
 ### **Flash MicroPython Firmware on Mac/GNU Linux**
@@ -54,8 +54,8 @@ In this tutorial, we will guide you through the process of downloading and insta
 - Press and hold the BOOT button on the back of K10, connect the board to your Mac/PC then release BOOT button.
 - Click "connect" to choose the port.
 ![image.png](img/gettingstarted_mpy/flashdownload3.png)
-- Enter the "DIY" page and choose the .bin firmware which downloaded from Google Drive.
-- Change the Flash Address into 0x00
+- Enter the "DIY" page and select the `.bin` firmware file you downloaded from Google Drive.
+- Set the flash address to `0x00`.
 - Click "Program" to flash firmware.
 ![image.png](img/gettingstarted_mpy/flashdownload4.png)
 
@@ -64,7 +64,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 - Select the ESP32 device in Thonny.<br/>
 ![image.png](img/gettingstarted_mpy/Thonny1.png)
 
-- Creat a new file and enter the code.<br/>
+- Create a new file and enter the code.<br/>
 ![image.png](img/gettingstarted_mpy/Thonny2.png)
 
 ````python title="Screen Display"
@@ -104,10 +104,10 @@ while True:
 ![image.png](img/gettingstarted_mpy/Thonny5.png)
 
 ## **MicroPython Example**
-Cklik to the [MicroPython Block Example](../Examples/examples_mpy_block.md) or [MicroPython Example](../Examples/examples_mpy.md).
+See the [MicroPython Block Example](../Examples/examples_mpy_block.md) or [MicroPython Example](../Examples/examples_mpy.md).
 
 ## **Flash back to Arduino C firmware**
-The original firmware for K10 is ArduinoC firmware, supports development in Arduino environments such as Mind+/Arduino IDE. If you want to switch back to Arduino development after using MicroPython, we offer the following two methods for you to flash the Arduino C firmware:<br/>
+The K10 ships with Arduino C firmware for use with Mind+ or Arduino IDE. Use one of the methods below to restore it after using MicroPython.<br/>
 **Method 1**<br/>
 Restore the device to the factory Arduino firmware in [Mind+ V1](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).<br/>
 
@@ -117,10 +117,10 @@ Or click on erase after the K10 is connected to Mind+ V2.
 ![image.png](img/gettingstarted_mpy/Restore3.png)
 
 !!! Note 
-    Mind+ is available for Windows only at the moments.
+    Mind+ is currently available for Windows only.
 
 **Method 2**<br/>
-For the MacOS/GNU Linux user the Arduino C firmware can be flash back by using the Arduino IDE.
+On macOS or GNU/Linux, you can restore the Arduino C firmware using the Arduino IDE.
 
 - Download and configure Arduino IDE by following [this tutorial](../GettingStarted/gettingstarted_arduinoide.md).<br/>
 - Choose the model as "EN".

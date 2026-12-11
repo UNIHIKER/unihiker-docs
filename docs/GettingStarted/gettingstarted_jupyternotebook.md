@@ -3,10 +3,10 @@ In this tutorial, you will learn about Jupyter Notebook and how to program in it
 ## **Getting started with Jupyter Notebook**
 <a name="C3Tuh"></a>
 ### **Concept**
-Jupyter Notebook is a open-source web application that enables users to create and share documents that include real-time code, equations, visualizations, and explanatory text. It provides an interactive interface for writing and running code in languages such as Python, making it valuable for tasks like data analysis, machine learning, and statistical modeling. The "cell" structure allows for running code independently and easily observing the results, making it an excellent tool for teaching and demonstrations.<br />![image.png](img/Jupyter Notebook(build-in) - Python/1694761069647-6dd94387-1520-42d6-8135-eaeb71680814.png)
+Jupyter Notebook is an open-source web application that enables users to create and share documents that include real-time code, equations, visualizations, and explanatory text. It provides an interactive interface for writing and running code in languages such as Python, making it valuable for tasks like data analysis, machine learning, and statistical modeling. The "cell" structure allows for running code independently and easily observing the results, making it an excellent tool for teaching and demonstrations.<br />![image.png](img/Jupyter Notebook(build-in) - Python/1694761069647-6dd94387-1520-42d6-8135-eaeb71680814.png)
 <a name="lZdFc"></a>
 ### **Installation**
-Jupyter Notebook is already built-in for UNIHIKER, so there is no need to install the application on your computer.
+Jupyter Notebook comes preinstalled on the UNIHIKER, so there is no need to install the application on your computer.
 <a name="w8vW2"></a>
 ### **Requirements** 
 Jupyter Notebook is a web-based application, so it requires the use of a computer's web browser. It is compatible with most common browsers, except for Internet Explorer. Some recommended browsers include:
@@ -67,7 +67,7 @@ while True:
 
 
 ---  
-**Congratulations, you have successfully implemented programming control for the UNIHIKER. Now, you can explore exciting projects or understanding deeper of UNIHIKER.The possibilities are endless with UNIHIKER. Have fun exploring and learning!**  
+**Congratulations, you have successfully implemented programming control for the UNIHIKER. You can now try the projects below or learn more about the UNIHIKER. Have fun exploring and learning!**
 
 **1. Discover more programming exercises: [Examples](../Examples/PythonCodingExamples/index.md)**  
 **2. Explore Python libraries related to UNIHIKER: [Reference](../LanguageReference/UNIHIKER_Library/index.md)**  

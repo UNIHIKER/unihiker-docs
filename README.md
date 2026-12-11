@@ -4,7 +4,7 @@ The source code of the documentation hosted at [www.unihiker.com/wiki/](https://
 ## Host the documentation locally
 
 1. **Install Software**
-    - Python3
+    - Python 3
     - Git
 
 2. **Install mkdocs and mkdocs-material**
@@ -37,4 +37,4 @@ We welcome any contributions you can provide, such as:
 - Additional annotated examples for others to follow
 - And much more! - Anything that you think would be good to add for the growth of this community is greatly appreciated
 
-Making a contribution is as simple as forking this repository, making edits to your fork, and contributing those edits as a pull request. For more information on how to make a pull request, see [Github's documentation](https://help.github.com/articles/using-pull-requests/).
+Making a contribution is as simple as forking this repository, making edits to your fork, and contributing those edits as a pull request. For more information on how to make a pull request, see [GitHub's documentation](https://help.github.com/articles/using-pull-requests/).

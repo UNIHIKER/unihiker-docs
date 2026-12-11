@@ -38,7 +38,7 @@ void loop() {
 Format the TF card to FAT32 and install it on K10. Press button A on the K10 to take a picture and button B to display it.<br/>
 
 !!! Note 
-    TF card is need to run this programme
+    You need a TF card to run this program.
 
 ````c++ title="Electronic photo album"
 #include "unihiker_k10.h"
@@ -475,9 +475,9 @@ void loop() {
 ````
 ![image.gif](img/example_mindplus/exampleMindplus24.gif){: width="250px"}
 
-## **Audio-Play build-in music**
+## **Audio-Play built-in music**<a id="audio-play-build-in-music"></a>
 The following example plays the music “BIRTHDAY” in the background when button A is pressed; press button B to play the alphabet song (1155661)<br/>
-````c++ title="Play build-in music"
+````c++ title="Play built-in music"
 #include "unihiker_k10.h"
 
 void onButtonAPressed();

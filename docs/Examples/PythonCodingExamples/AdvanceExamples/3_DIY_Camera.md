@@ -54,7 +54,7 @@ while (cap.isOpened()):
         key = cv2.waitKey(10)  #Detect whether the 10ms key is pressed.if imshow is used in a loop, waitKey must be used to avoid the window from freezing.
         if key & 0xFF == ord('a'):  # Press the A key to enter the save image operation below
             cv2.imwrite(str(index) + ".png", frame)
-            print("save" + str(index) + ".png successfuly!")
+            print("save" + str(index) + ".png successfully!")
             print("-------------------------")
             index += 1
         '''Press the B key to exit the program'''

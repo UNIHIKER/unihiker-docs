@@ -20,7 +20,7 @@ The following two functions can achieve the same effect.
 | :--------------     | :--------------------      |
 | **Description**     | Input digital level.       |  
 | **Parameters**      | **None                     |  
-| **Return**          | high-level(1) orlow-level(0)   |  
+| **Return**          | High (1) or low (0) |
 
 
 #### 1.3 value( )
@@ -28,7 +28,7 @@ The following two functions can achieve the same effect.
 | :--------------     | :--------------------      |
 | **Description**     | Input digital level.       |  
 | **Parameters**      | **None                     |  
-| **Return**          | high-level(1) orlow-level(0)    |  
+| **Return**          | High (1) or low (0) |
 
 
 

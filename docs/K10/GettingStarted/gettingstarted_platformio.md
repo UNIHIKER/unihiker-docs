@@ -1,11 +1,11 @@
-## **UNIHIKER K10 with Platform IO**
+## **UNIHIKER K10 with PlatformIO**<a id="unihiker-k10-with-platform-io"></a>
 PlatformIO is a cross-platform, cross-architecture, multiple framework, professional tool for embedded systems engineers and for software developers who write applications for embedded products.
 In this tutorial, we will guide you through the entire process of downloading, installing, and configuring PlatformIO on your computer.<br/>
 ![platformio](img/gettingstarted_platformio/Platformio.png)
 
 ## **Download Code Editor**
-Platform IO is typically installed via code editor/IDE like CLion or VSCode. This tutorial will introduce how to configure Platform IO in these two IDEs.
-If you are using another IDE, please refer to [this document](https://docs.platformio.org/en/latest/integration/ide/index.html) to learn how to configure Platform IO in your IDE.
+You can install PlatformIO in an IDE such as CLion or VS Code. This tutorial shows how to configure it in both.
+If you are using another IDE, please refer to [this document](https://docs.platformio.org/en/latest/integration/ide/index.html) to learn how to configure PlatformIO in your IDE.
 
 | **Download** |  |
 | --- | --- |
@@ -13,10 +13,10 @@ If you are using another IDE, please refer to [this document](https://docs.platf
 | **VSCode** | [Download](https://code.visualstudio.com/Download) |
 
 !!! Note 
-    The following configuration needs to be performed only once. Once the Platform IO SDK for K10 is successfully configured, you can directly find DFRobot->Unihiker K10 in Platform IO IDE when creating new projects.
+    The following configuration needs to be performed only once. Once the PlatformIO SDK for K10 is successfully configured, you can directly find DFRobot->Unihiker K10 in PlatformIO IDE when creating new projects.
 
-## **Install Platform IO extension/plug-in**
-### Platform IO in CLion
+## **Install PlatformIO extension/plug-in**<a id="install-platform-io-extensionplug-in"></a>
+### PlatformIO in CLion<a id="platform-io-in-clion"></a>
 [CLion](https://www.jetbrains.com/clion/) is a cross-platform C/C++ IDE for GNU Linux, macOS, and Windows. CLion includes such features as a smart editor, code generation, code quality assurance, automated refactorings, on-the-fly code analysis, project manager, integrated version control systems and debugger.
 
 ![CLion logo](https://resources.jetbrains.com.cn/storage/products/company/brand/logos/CLion.svg)
@@ -25,9 +25,9 @@ Refer to the [CLion Documentation page](https://www.jetbrains.com/clion/features
 
 
 !!! Note 
-    **Step 1** is a temporary step and depends on [CLion #CPP-19412: Automatically install PlatformIO Core](https://youtrack.jetbrains.com/issue/CPP-19412). You may also skip Step 1 and proceed from Step 2 to install the Platform IO IDE and  CLion.
+    **Step 1** is a temporary step and depends on [CLion #CPP-19412: Automatically install PlatformIO Core](https://youtrack.jetbrains.com/issue/CPP-19412). You may also skip Step 1 and proceed from Step 2 to install the PlatformIO IDE and  CLion.
 
-    **About Unihiker K10:** The Unihiker K10 cannot currently be selected directly in Platform IO. You must first create a Platform IO project using another random DFRobot board, then modify the ``platformio.ini`` file and download the SDK before you can begin development.
+    **About Unihiker K10:** The Unihiker K10 cannot currently be selected directly in PlatformIO. You must first create a PlatformIO project using another random DFRobot board, then modify the ``platformio.ini`` file and download the SDK before you can begin development.
 
     **Other plugins**: It is also recommend to install [Ini](https://plugins.jetbrains.com/plugin/6981-ini) plugin that provides syntax highlighting, formatting, code folding, and viewing structure for [“platformio.ini” (Project Configuration File)](https://docs.platformio.org/en/latest/projectconf/index.html#projectconf).
 
@@ -59,7 +59,7 @@ Open **File > Settings.. > Plugins** and go to the "Marketplace" tab. Search for
         ````
 
 6. **Run** this test code on Unihiker K10
-    - Once the SDK download complete, then the Platform IO in CLion is ready to go. 
+    - When the SDK download finishes, PlatformIO in CLion is ready to use.
     - Open ``main.cpp`` file from ``src`` folder and replace its contents with the next:
 
     ````c++ title="Hello Unihiker"
@@ -94,7 +94,7 @@ Open **File > Settings.. > Plugins** and go to the "Marketplace" tab. Search for
     - Build your project and upload code with ``ctrl+F5`` hotkey. The text "Unihiker" will appear on the Unihiker K10 screen.<br/>
     ![image.png](../Examples/img/example_mindplus/exampleMindplus6.gif){: width="250px"}
 
-### Platform IO in VSCode
+### PlatformIO in VSCode<a id="platform-io-in-vscode"></a>
 [Visual Studio Code](https://code.visualstudio.com/) is a lightweight but powerful source code editor which runs on your desktop and is available for Windows, macOS and Linux. It comes with built-in support for JavaScript, TypeScript and Node.js and has a rich ecosystem of extensions for other languages (such as C++, C#, Python, PHP, Go) and runtimes (such as .NET and Unity)
 
 
@@ -111,7 +111,7 @@ Open **File > Settings.. > Plugins** and go to the "Marketplace" tab. Search for
     **Linux Users:** To ensure a smooth experience with PlatformIO, it is essential to have the
     [python3-venv](https://github.com/platformio/platformio-core-installer/issues/85) package installed on your system.
 
-    **About Unihiker K10:** The Unihiker K10 cannot currently be selected directly in Platform IO. You must first create a Platform IO project using another random DFRobot board, then modify the ``platformio.ini`` file and download the SDK before you can begin development.
+    **About Unihiker K10:** The Unihiker K10 cannot currently be selected directly in PlatformIO. You must first create a PlatformIO project using another random DFRobot board, then modify the ``platformio.ini`` file and download the SDK before you can begin development.
 
 1. **Open** VSCode Package Manager
 2. **Search** for the official ``platformio ide`` [extension](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide)
@@ -175,9 +175,9 @@ void loop() {
 
 
 ### Serial Setup
-Like any other ESP32-S3 based dev board. The serial of Unihiker K10 is not automatically mapped to the USB-C port by default.<br/>
-Although we have already included the configuration of serial port mapping in the above-mentioned ``platformio.ini`` configuration file, but from the second project, the settings related to the serial port in ``platformio.ini`` need to be set up manully.<br/>
-Before uploading the code, please copy and paste the following Settings about the serial port at the end of ``platformio.ini``. Then you can see the data output by the serial port in your code in the serial monitor.<br/>
+The K10 does not route serial output to USB-C by default.<br/>
+The first project already includes these serial settings. For subsequent projects, add the settings to `platformio.ini` manually.<br/>
+Before uploading your code, add the following settings to the end of `platformio.ini`. You can then see serial output in the Serial Monitor.<br/>
 
 ````bash title="platformio.ini"
 build_flags = 
@@ -189,5 +189,5 @@ build_flags =
 The ``platformio.ini`` should look like this:
 ![serialsetup](img/gettingstarted_platformio/serialsetup.png)
 
-## **Platform IO Example**
-Cklik to the [Platform IO Example](../Examples/examples_arduinoide.md).
+## **PlatformIO Example**<a id="platform-io-example"></a>
+See the [PlatformIO Example](../Examples/examples_arduinoide.md).
