@@ -699,7 +699,7 @@ void loop() {
 You can generate your own QR code through some free [QR code generation sites](https://www.qr-code-generator.com/). <br/>
 
 !!! Note 
-     Note: You need a microSD card to run this example.. The Album Cover picture also needs to be stored on the microSD card.
+     Note: You need a microSD card to run this example. The Album Cover picture also needs to be stored on the microSD card.
 
 
 Below is the "Album cover" QR code we generated
