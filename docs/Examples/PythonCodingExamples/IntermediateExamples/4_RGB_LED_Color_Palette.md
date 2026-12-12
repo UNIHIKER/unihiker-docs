@@ -1,5 +1,5 @@
 ## **Project Introduction**
-In this section, we used an external knob and an external adjustable color LED to achieve a RGB LED colour palette.
+This example uses a knob to adjust the color of an external RGB LED.
 UNIHIKER is equipped with a microcontroller responsible for controlling onboard components and GPIO.   
 
 Based on this functionality, we can control the external RGB LED by Pin22. At the same time, we use the ADC class to obtain the value of the external knob to control the LED. This project uses the NeoPixel method in the PinPong library of Python to control the RGB LED externally connected through side pins of the board. 

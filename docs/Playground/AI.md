@@ -14,7 +14,7 @@ There is no onboard camera on UNIHIKER, so when running applications that requir
 
 | ![image.png](img/AI/1723445228742-59515696-f8f6-4ebf-b9f3-bdb9b033d89e.png) | ![image.png](img/AI/1723445258420-34721b0f-b0cb-4edb-a3ee-373b2744f4cf.png) |
 | --- | --- |
-| [0.3 MegaPixels USB Camera for Raspberry Pi / NVIDIA Jetson Nano / UNIHIKER](https://www.dfrobot.com/product-2089.html) | USB carema for free driv |
+| [0.3 MegaPixels USB Camera for Raspberry Pi / NVIDIA Jetson Nano / UNIHIKER](https://www.dfrobot.com/product-2089.html) | USB camera with no driver installation required |
 
 The microphone is mounted on UNIHIKER, so there is no need for external devices for speech recognition cases.
 ![image.png](img/AI/1723445471564-f4ab8573-af1f-49b8-aa18-2e224125ff6f.png)

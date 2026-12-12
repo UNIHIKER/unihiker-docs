@@ -29,7 +29,7 @@ Board("UNIHIKER").begin()  #Initialize, select board type, do not input board ty
 #P0 P2 P3 P8 P9 P10 P16 P21 P22 P23
 pwm0 = PWM(Pin(Pin.P21)) #Input Pin into PWM to achieve analog output
 #PWM supports a range of 0-1023
-pwm0.freq(1000)  #set PWM frequence 
+pwm0.freq(1000)  # Set the PWM frequency.
 while True:  #loop
     pwm0.duty(0)
     time.sleep(2)

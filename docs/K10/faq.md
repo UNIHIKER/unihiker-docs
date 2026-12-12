@@ -1,12 +1,12 @@
 ## **How to code K10 in Mind+**
-**Q: Can't find K10 after downloading the Mind+**<br/>
-A: The K10 is a microcontroller dev board and must be programmed in Mind+ offline mode, and the version of Mind should be 1.8.1 or above.
+**Q: Why can't I find the K10 after downloading Mind+?**<br/>
+A: The K10 is a microcontroller development board and must be programmed in Mind+ offline mode. Use Mind+ version 1.8.1 or later.
 
 **Q: How do I code in Mind+?**<br/>
 A: Please view this [page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/)
 
 
-## **Windows 7 can not connnect to the K10**
+## **Windows 7 cannot connect to the K10**<a id="windows-7-can-not-connnect-to-the-k10"></a>
 **Q: I can't find the port number of K10 in offline mode. Do I need to install the driver?**<br/>
 A: 
 
@@ -19,9 +19,9 @@ A:
 ![image.png](img/faq/faq3.png) 
 ![image.png](img/faq/faq4.png) 
 
-**Q: After selecting the K10 board to uploading the following error message appears: spawn ENAMETOOLONG.**<br/>
+**Q: Why does "spawn ENAMETOOLONG" appear after I select the K10 board to upload a program?**<br/>
 ![image.png](img/faq/faq1.png) 
-A: This is a bug in the public beta version of Mind+, we've fixed it in the formal release. Please download and install the Mind+ through [this page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).
+A: This is a bug in the public beta version of Mind+. We've fixed it in the official release. Please download and install Mind+ from [this page](https://www.unihiker.com/wiki/K10/GettingStarted/gettingstarted_mindplus/).
 
 **Q: K10 continues to reboot and crash after uploading a program.**
 A: Please select K10 in Mind+ offline mode and click “Restore device initialization settings”.
@@ -39,8 +39,8 @@ Reason: Due to the large size of the K10 screen, it takes up a large amount of m
 **Q: The board restarts abnormally when using multi-threaded, sub-threaded related blocks.**
 A: Any of the blocks in the "screen" section can not be used under the “ hat block in the sub-thread, and any of the blocks in the “Artificial Intelligence” section except for the blocks related to voice recognition. Blocks in the “Screen Display” section and most blocks in the “AI” section cannot be used inside sub-threads. The only exception is voice recognition blocks.
 
-**Q: When using a TF card with AI-related blocks, the board restarts abnormally.**
-A: TF card abnormality: when K10 initializes some poor quality TF card it will generate an unknown error causing the program to crash when used in combination with the AI function. It is recommended to use 16G/32G memory card from DFRobot official store. You can delete all the blocks related to the TF card first, and then test if the reboot problem still exists, in order to quickly troubleshoot whether it is a TF card problem.
+**Q: When using a microSD card with AI-related blocks, the board restarts abnormally.**
+A: microSD card abnormality: when K10 initializes a poor-quality microSD card, it will generate an unknown error causing the program to crash when used in combination with the AI function. It is recommended to use 16G/32G memory card from DFRobot official store. You can delete all the blocks related to the microSD card first, and then test if the reboot problem still exists, in order to quickly troubleshoot whether it is a microSD card problem.
 
 **Q: The board reboots abnormally when using only the AI-related functions integrated on the board and not using any other extended functions.**
 A: The built-in model file of the board is damaged, click “Restore Device Initial Settings” to burn the preset model for the board again.
@@ -67,14 +67,14 @@ If the issue truly stems from an error in include TFT_eSPI, you will encounter t
 After removing the incorrectly called TFT_eSPI, this issue will be resolved.
 
 ## **Audio**
-Q: When playing wav files from a TF card, the playback sound has a noticeable speedup or the playback sound is garbled.
-A: Wav file exception, the wav audio need to be uncompressed dual-channel files.
+Q: When playing wav files from a microSD card, the playback sound has a noticeable speedup or the playback sound is garbled.
+A: WAV audio files must be uncompressed and have two channels.
 WAV files can be exported as stereo channels at this [website](https://cloudconvert.com/mp3-to-wav)
 
 Q: When used in conjunction with multi-threading, note playback/audio playback cannot be started again after the thread is stopped.
 A: When playing notes/audio in a subthread, the subthread cannot be stopped during playback, otherwise the notes will not be played when the thread is started again.
 
-## **WiFi**
+## **Wi-Fi**<a id="wifi"></a>
 Q: K10 unable to connect to the hotspot on the UNIHIKER M10.
 A: UNIHIKER M10 must have the OS of version 0.3.7 or above, and then switch the mode to WPA2 in "5-Switch Wireless Hotspot Mode".
 [UNIHIKER M10 install OS tutorial](https://www.unihiker.com/wiki/SystemAndConfiguration/UnihikerOS/)

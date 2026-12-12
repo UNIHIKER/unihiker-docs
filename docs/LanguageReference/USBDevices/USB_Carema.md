@@ -197,7 +197,7 @@ while (cap.isOpened()):
         key = cv2.waitKey(1)  # Refresh the image every 1ms, and the delay cannot be 0, otherwise the read result will be a static frame
         if key & 0xFF == ord('a'):  # Press the A key to enter the save image operation below
             cv2.imwrite(str(index) + ".png", frame)
-            print("save" + str(index) + ".png successfuly!")
+            print("save" + str(index) + ".png successfully!")
             print("-------------------------")
             index += 1
             # lz = cv2.VideoWriter('/root/video/output.mp4',fourcc,3,(240,320))  # Store video recordings

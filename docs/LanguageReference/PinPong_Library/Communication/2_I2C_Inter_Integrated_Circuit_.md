@@ -115,7 +115,7 @@ i2c = I2C()
 data_ls=[0x55,0xAA,0x11,0x02,0x2D,0x01,0x00,0x40]  # data
 
 while True: 
-    i2c.writeto(0x32,data_ls)  # Wirte data
+    i2c.writeto(0x32,data_ls)  # Write data
     read_data = i2c.readfrom_mem(0x32,0,1)  # Read data
     if read_data is not None and len(read_data) > 0:  # Format the received data
         print(hex(read_data[0]))

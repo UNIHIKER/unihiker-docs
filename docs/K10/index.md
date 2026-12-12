@@ -12,7 +12,7 @@ Unleash your imagination and embark on a new journey with the UNIHIKER K10.
       Essential for Beginners
     &nbsp;__[![image.png](img/index/started.png){width=230, style="display:block;margin: 0 auto"}][start]__
 
-    __&nbsp;[Mind+][MindPlus] | &nbsp; [Arduino IDE][arduinoide] | &nbsp; [Platform IO][platformio] |&nbsp; [MicroPython][micropython]__ 
+    __&nbsp;[Mind+][MindPlus] | &nbsp; [Arduino IDE][arduinoide] | &nbsp; [PlatformIO][platformio] |&nbsp; [MicroPython][micropython]__
 
 
 -   :material-file-tree: &nbsp; __[Examples][examples]__  

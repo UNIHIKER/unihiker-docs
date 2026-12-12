@@ -5,7 +5,7 @@ In this tutorial, we will guide you through the process of downloading and insta
 
 !!! Note 
     Mind+ is only available for Windows at the moment.<br/>
-    MacOS/GNU Linux users can code on K10 via Arduino IDE or MicroPython.<br/>
+    On macOS and GNU/Linux, you can program the K10 using the Arduino IDE or MicroPython.<br/>
     We will actively update the IDE and SDK for K10 in the near future.
 
 
@@ -14,15 +14,15 @@ In this tutorial, we will guide you through the process of downloading and insta
 | --- | --- |
 | **Download from Mind+:** | [Download](https://mindplus.cc/download-en.html) |
 | **Download from Google Drive:** | [Download](https://drive.google.com/drive/folders/1yiKYmkbPPsy_453x77djwkAXjnhWeNgS?usp=sharing) |
-UNIHIKER K10 only support Mind+ version V1.8.1 or above.
+The UNIHIKER K10 requires Mind+ V1.8.1 or later.
 
 ### **Code**
 - Open Mind+ and switch to "Offline" mode.<br/>
 ![image.png](img/gettingstarted_mindplus/Mindplus1.png)
-- Click "Extension", in the extension page, click "Board", select "UNIHIKER K10", click "Back". Click "Back" to finish loading.<br/>
+- Click "Extension", open "Board", and select "UNIHIKER K10". Click "Back" twice to finish loading.<br/>
 ![image.png](img/gettingstarted_mindplus/Mindplus2.png)
 
-- Connect the USB-C port of K10 to the USB port of your computer, click “Connect Device” in mind+, find the corresponding K10 device and click it to complete the device connection.<br/>
+- Connect the K10 to your computer over USB. In Mind+, click “Connect Device” and select your K10.<br/>
 ![image.png](img/gettingstarted_mindplus/Mindplus3.png)
 
 - Cache text “Hello UNIHIKER K10” in different colors on line 2, line 4 and line 6 of K10 respectively. Then show cached content.<br/>
@@ -34,10 +34,10 @@ UNIHIKER K10 only support Mind+ version V1.8.1 or above.
 - After the program is successfully uploaded, the K10 screen displays the text "Hello, UNIHIKER" in different colors.
 
 ## **Factory Program**
-After uploading other programs, the factory program will be overwritten, if you want to re-experience the factory program, you can follow the process below:<br/>
+Uploading another program overwrites the factory program. Follow these steps to restore it.<br/>
 
-- Download [factory program](img/gettingstarted_mindplus/UNIHIKER%20K10-UserProgram-EN-260810.zip)<br/>
-- Unzip the program and open it with Notepad/VSCode etc. and copy the entire contents.<br/>
+- Download the [factory program](img/gettingstarted_mindplus/UNIHIKER%20K10-UserProgram-EN-260810.zip)<br/>
+- Extract the archive, open the program in a text editor such as Notepad or VS Code, and copy its contents.<br/>
 - Paste it into the manual editing area of Mind+.<br/>
 ![image.png](../img/get-started/getstarted5.png)<br/>
 - Select the K10 and upload the code.
@@ -46,13 +46,13 @@ After uploading other programs, the factory program will be overwritten, if you 
 For more UNIHIKER K10 programming tips for Mind+, please visit [Mind+ Example](../Examples/examples_mindplus.md).
 
 ## **Mind+ Example**
-Click to the [Mind+ Example](https://www.unihiker.com/wiki/K10/Examples/examples_mindplus/).
+Click the [Mind+ Example](https://www.unihiker.com/wiki/K10/Examples/examples_mindplus/) link.
 
 
 ## **Supported Sensors**
 At present, K10 only opens up some of the commonly used sensors, and the compatibility of more sensors will be iterated in subsequent versions.
 
-### Offical library
+### Official library<a id="offical-library"></a>
 
 #### Sensor
 
@@ -62,7 +62,7 @@ At present, K10 only opens up some of the commonly used sensors, and the compati
 | SEN0203         | [Digital/Analogue Heart Rate Sensor](https://www.dfrobot.com/product-1540.html)         | V1.8.1 RC1.0 - K10 beta version 2410122 |
 | SEN0228         | [I2C VEML7700 Ambient Light Sensor](https://www.dfrobot.com/product-1620.html)   | V1.8.1 RC1.0 - K10 beta version 241012 |
 | SEN0517         | [I2C ICP10111 Barometric Pressure Sensor](https://www.dfrobot.com/product-2525.html)     | V1.8.1 RC1.0 - K10 beta version 241012 |
-| SEN0236         | [I2C BEM280 Environment Sensor](https://www.dfrobot.com/product-1606.html)       | V1.8.1 RC1.0 - K10 beta version 241012 |
+| SEN0236         | [I2C BME280 Environmental Sensor](https://www.dfrobot.com/product-1606.html)       | V1.8.1 RC1.0 - K10 beta version 241012 |
 | SEN0248         | [I2C BME680 Environmental Sensor](https://www.dfrobot.com/product-1697.html)       | V1.8.1 RC1.0 - K10 beta version 241012 |
 | DFR0034         | [Analogue sound sensors](https://www.dfrobot.com/product-83.html)               | V1.8.1 RC1.0 - K10 beta version 241012 |
 | SEN0291         | [I2C Digital Power Meter](https://www.dfrobot.com/product-1827.html)               | V1.8.1 RC1.0 - K10 beta version 241012 |
@@ -102,7 +102,7 @@ At present, K10 only opens up some of the commonly used sensors, and the compati
 | SEN0575 | [Tipping Bucket Rainfall Sensor](https://www.dfrobot.com/product-2689.html)                | V1.8.1 RC1.0 - K10 beta version 250103 |
 | SEN0334 | [SHT31-F Digital Temperature and Humidity Sensors](https://www.dfrobot.com/product-2014.html) | V1.8.1 RC1.0 - K10 beta version 250103 |
 | SEN0322 | [I2C Oxygen Concentration Sensor](https://www.dfrobot.com/product-2052.html)       | V1.8.1 RC1.0 - K10 beta version 250103 |
-| SEN0619 | [BMM350 TTriple-Axis Magnetometer Sensor](https://www.dfrobot.com/product-2874.html)    | V1.8.1 RC1.0 - K10 beta version 250103 |
+| SEN0619 | [BMM350 Triple-Axis Magnetometer Sensor](https://www.dfrobot.com/product-2874.html)    | V1.8.1 RC1.0 - K10 beta version 250103 |
 
 ![image.png](img/gettingstarted_sensorCompatible/sensorCompatible1.png)
 

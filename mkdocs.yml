@@ -183,7 +183,7 @@ nav:
           - 10.Draw the Olympic Rings: Examples/PythonCodingExamples/BasicExamples/examples_py_draw_the_olympic_rings.md
           - 11.Where is the Mouse: Examples/PythonCodingExamples/BasicExamples/examples_py_where_is_the_mouse.md
           - 12.Switch Albums with Keyboard: Examples/PythonCodingExamples/BasicExamples/examples_py_switch_albums_with_keyboard.md
-          - 13.Recoder: Examples/PythonCodingExamples/BasicExamples/examples_py_recoder.md
+          - 13.Recorder: Examples/PythonCodingExamples/BasicExamples/examples_py_recoder.md
           - 14.Music Player: Examples/PythonCodingExamples/BasicExamples/examples_py_music_player.md
           - 15.LED Flashing: Examples/PythonCodingExamples/BasicExamples/examples_py_led_flashing.md
           - 16.Button Light: Examples/PythonCodingExamples/BasicExamples/examples_py_button_lights.md
@@ -202,7 +202,7 @@ nav:
           - 8.Bluetooth(with UNIHIKER): Examples/PythonCodingExamples/IntermediateExamples/8_Bluetooth_Unihiker2Unihiker.md
           - 9.Bluetooth(with BLELink): Examples/PythonCodingExamples/IntermediateExamples/9_Bluetooth_Unihiker2BLELink.md
           - 10.Bluetooth(with APP): Examples/PythonCodingExamples/IntermediateExamples/10_Bluetooth_Unihiker2BLEAPP.md
-        - Advance Examples:
+        - Advanced Examples:
             - 1.AI Voice Light: Examples/PythonCodingExamples/AdvanceExamples/1_AI_Voice_Controlled_Lights.md
             - 2.Speech Synthesis Assistant: Examples/PythonCodingExamples/AdvanceExamples/2_Speech_Synthesis_Assistant.md
             - 3.DIY Camera: Examples/PythonCodingExamples/AdvanceExamples/3_DIY_Camera.md
@@ -325,12 +325,12 @@ nav:
       - Getting Started: K10/get-started.md
       - MindPlus: K10/GettingStarted/gettingstarted_mindplus.md
       - Arduino IDE: K10/GettingStarted/gettingstarted_arduinoide.md
-      - Platform IO: K10/GettingStarted/gettingstarted_platformio.md
+      - PlatformIO: K10/GettingStarted/gettingstarted_platformio.md
       - MicroPython: K10/GettingStarted/gettingstarted_mpy.md
       - Schematik: K10/GettingStarted/gettingstarted_schematik.md
     - 🌟 Examples:
       - Mindplus Examples: K10/Examples/examples_mindplus.md
-      - Arduino IDE/Platform IO Examples: K10/Examples/examples_arduinoide.md
+      - Arduino IDE/PlatformIO Examples: K10/Examples/examples_arduinoide.md
       - MicroPython Examples(Code): K10/Examples/examples_mpy.md
       - MicroPython Examples(Blocks): K10/Examples/examples_mpy_block.md
     - 📜 Code Reference:
@@ -338,7 +338,7 @@ nav:
       - Arduino/PlatformIO API List: K10/CodeReference/CodeReference_arduinoide.md
     - 🪄 Playground: 
       - MindPlus Tutorial(Block): K10/Playground/Tutorial(Block).md
-      - LLM Voice/Visual Chatboat Xiaozhi AI - support Deepseek: K10/Playground/XiaozhiAI.md
+      - LLM Voice/Visual Chatbot Xiaozhi AI - supports DeepSeek: K10/Playground/XiaozhiAI.md
       - Muse: K10/Playground/muse_unihiker_k10.md
     - 📝Specification: K10/HardwareReference/hardwarereference_specs.md
     - 💾 Reference Download: K10/HardwareReference/hardwarereference_stepschematic.md

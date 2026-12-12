@@ -24,7 +24,7 @@ Instantiate an object of the GUI class within the UNIHIKER class, and call the d
 
 ```python
 #  -*- coding: UTF-8 -*-
-from unihiker import GUI  # Import the packag 
+from unihiker import GUI  # Import the package
 gui = GUI()               # Instantiate the GUI class
 
 # Load and display an image at (0, 0) with the original size
@@ -65,7 +65,7 @@ In this simple example, captures the camera image and passes it to the UNIHIKER 
 
 
 ### **Example Code 2**
-we use the opecv library to capture the camera image, use the pinpong library to obtain the on-board light value of the UNIHIKER, and then use the draw_image, draw_text, and config functions of the unihiker library to overlay and display them on the UNIHIKER screen.
+we use the OpenCV library to capture the camera image, use the pinpong library to obtain the on-board light value of the UNIHIKER, and then use the draw_image, draw_text, and config functions of the unihiker library to overlay and display them on the UNIHIKER screen.
 
 ```python
 #  -*- coding: UTF-8 -*-
@@ -89,7 +89,7 @@ while True:
     ret, img = vd.read()
     if ret:
         img = cv2.rotate(img,cv2.ROTATE_90_CLOCKWISE) #Rotate 90 degrees
-        img= Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)) #Convert the opecv image format to the UNIHIKER library image format
+        img= Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)) #Convert the OpenCV image format to the UNIHIKER library image format
         bgImg.config(image=img)
     ltTxt.config(text=(str(light.read())))
 ```

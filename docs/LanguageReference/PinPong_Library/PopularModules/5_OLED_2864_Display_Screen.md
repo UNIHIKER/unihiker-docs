@@ -1,5 +1,5 @@
 ### **Description**
-OLED 2864 display module is a compact monochrome graphic display module from DFRobot.It embeded an 0.96" OLED screen with 128x64 high resolution.Because of the advantages of OLED technology,the module own wider viewing angles and improved brightness compared with the character LCD.
+The OLED 2864 display module is a compact monochrome graphics display module from DFRobot. It has a 0.96-inch OLED screen with a resolution of 128 × 64. Thanks to OLED technology, the module has wider viewing angles and improved brightness compared with a character LCD.
 UNIHIKER is equipped with a microcontroller that is responsible for controlling the onboard components and GPIO pins. To achieve this, we will utilize the Python PinPong library to connect and control the OLED 2864 Display Screen externally through the side pins of the board.
 ### **Common functions**
 
@@ -74,6 +74,9 @@ while True:
 ```
 **Program Effect:**
 ![image.png](img/5_OLED_2864_Display_Screen/1723026261581-748208c2-d665-40de-a0ea-707011099e3d.png)
+
+!!! note "Temporary afterimages"
+    Displaying the same image on this OLED for a long time can leave a temporary afterimage, which can clear after the display is left unused. [Panel datasheet, section 8.5](https://dfimg.dfrobot.com/wiki/18672/DFR0486_ssd1306-oled-display-module_datasheet_v1.0.pdf#page=30)
 
 
 ---

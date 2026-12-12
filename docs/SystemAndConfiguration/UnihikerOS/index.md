@@ -66,7 +66,7 @@ After the system image is burned, the system is in its initial state, and you ne
 | --- | --- |
 | A |  [click here](https://www.dfrobot.com/forum/topic/339927) |
 
-| **Q** | **Can I update the system directly from a USB flash drive or microSD (TF) card?** |
+| **Q** | **Can I update the system directly from a USB flash drive or microSD card?** |
 | --- | --- |
 | A | Yes, if your UNIHIKER M10 is already running V0.5.0 or later. Copy an extracted V0.5.0 or later `.img` file to the root of an exFAT USB flash drive or microSD card. Insert it, hold **A** while powering on the board, and select **System Update** in Recovery. See [System Update from USB or microSD](./recovery-mode.md#system-update-from-usb-or-microsd) for the full steps. If your board is running an older image, flash V0.5.0 or later from a computer first. |
 

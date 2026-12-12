@@ -1,5 +1,5 @@
 ## UNIHIKER_K10
-The UNIHIKER K10 library is a library for controlling the K10 on-screen display, on-board sensors, SD card, and playing sound.
+The UNIHIKER K10 library is a library for controlling the K10 on-screen display, on-board sensors, microSD card, and playing sound.
 Note: The source code for this library will be made available on the DFRobot GitHub when the UNIHIKER K10 SDK is upgraded to the full version.
 ````c++ title="Init"
 /**
@@ -134,13 +134,13 @@ void clearCode(void);
 ````c++ title="microSD card"
 /**
  * @fn initSDFile
- * @brief Initialize the SD card file system
+ * @brief Initialize the microSD card file system
  */
 void initSDFile(void);
 
 /**
  * @fn photoSaveToTFCard
- * @brief Save a photo to the SD card
+ * @brief Save a photo to the microSD card
  * @param imagePath Path to save the photo
  */
 void photoSaveToTFCard(const char *imagePath);
@@ -148,14 +148,14 @@ void photoSaveToTFCard(String imagePath);
 
 /**
  * @fn playTFCardAudio
- * @brief Play music from SD card
+ * @brief Play music from the microSD card
  */
 void playTFCardAudio(const char* path);
 void playTFCardAudio(String path);
 
 /**
  * @fn recordSaveToTFCard
- * @brief Record and save to SD card
+ * @brief Record and save to the microSD card
  * @param path Storage path
  * @param time Recording duration
  */
@@ -236,7 +236,7 @@ void stopPlayTone(void);
 
 /**
  * @fn stopPlayAudio
- * @brief Stop playing music from SD card
+ * @brief Stop playing music from the microSD card
  */
 void stopPlayAudio(void);
 

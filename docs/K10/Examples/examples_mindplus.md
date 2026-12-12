@@ -9,7 +9,7 @@ Showing local picture<br/>
 ![image.png](img/example_mindplus/exampleMindplus4.png){: width="250px"}
 
 ## **Display-Electronic photo album**
-Format the TF card to FAT32 and install it on K10. Press button A on the K10 to take a picture and button B to display it.<br/>
+Format the microSD card to FAT32 and install it on K10. Press button A on the K10 to take a picture and button B to display it.<br/>
 ![image.png](img/example_mindplus/exampleMindplus5.png){: width="300px"}
 ![image.gif](img/example_mindplus/exampleMindplus5.gif){: width="250px"}
 
@@ -60,7 +60,7 @@ Interrupt way:<br/>
 Display screen tilt:<br/>
 
 !!!
-    Running this program requires a TF card, and the four arrow images must be saved to the SD card in advance.
+    Running this program requires a microSD card, and the four arrow images must be saved to the microSD card in advance.
 
 ![image.png](img/example_mindplus/exampleMindplus22.png){: width="350px"} 
 ![image.gif](img/example_mindplus/exampleMindplus21.gif){: width="250px"}<br/>
@@ -76,15 +76,15 @@ Pedo meter:<br/>
 ![image.png](img/example_mindplus/exampleMindplus24.png){: width="250px"}
 ![image.gif](img/example_mindplus/exampleMindplus24.gif){: width="250px"}
 
-## **Audio-Play build-in music**
+## **Audio-Play built-in music**<a id="audio-play-build-in-music"></a>
 Press button A to play the music “BIRTHDAY” in the background; press button B to play the alphabet song (1155661)<br/>
 ![image.png](img/example_mindplus/exampleMindplus25.png) 
 
 ## **Audio-Record and play**
 !!!
-    Running this program requires a TF card.
+    Running this program requires a microSD card.
 
-Press button A to record 3 seconds of audio and store it to the TF card; press button B to play the recorded audio.<br/>
+Press button A to record 3 seconds of audio and store it to the microSD card; press button B to play the recorded audio.<br/>
 ![image.png](img/example_mindplus/exampleMindplus26.png) 
 
 ## **AI-Face detection**
@@ -111,7 +111,7 @@ You can generate your own QR code through some free [QR code generation sites](h
 Below is the "Album cover" QR code we generated
 
 !!!
-    Running this program requires a TF card, and the album cover needs to be stored in the TF card in advance.
+    Running this program requires a microSD card, and the album cover needs to be stored in the microSD card in advance.
 
 ![image.png](img/example_mindplus/exampleMindplus30.png){: width="400px"}
 ![image.gif](img/example_mindplus/exampleMindplus30.gif){: width="300px"}

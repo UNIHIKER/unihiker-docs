@@ -2,7 +2,7 @@
 
 ## **How Recovery Works**
 
-Starting with UNIHIKER OS V0.5.0, the M10 stores the base system and user data separately. User data includes libraries and programs you install, your files, and your settings. In Recovery, you can reset that data, update the base system from a USB flash drive or microSD (TF) card, or back up and restore user data. A Recovery backup is not a full-disk image.
+Starting with UNIHIKER OS V0.5.0, the M10 stores the base system and user data separately. User data includes libraries and programs you install, your files, and your settings. In Recovery, you can reset that data, update the base system from a USB flash drive or microSD card, or back up and restore user data. A Recovery backup is not a full-disk image.
 
 ![Recovery overview: factory reset, system update, and user data backup and restore](img/recovery-mode/recovery-overview.png)
 
@@ -44,7 +44,7 @@ Use Factory Reset to recover from a software problem or clear a board before han
 
 ### **System Update from USB or microSD**
 
-1. Download and extract a [UNIHIKER M10 system image](./unihiker_os_image.md) for **V0.5.0 or later**. Copy the `.img` file to the root of an **exFAT**-formatted USB flash drive or microSD (TF) card. Keep the original `unihiker_vx.x.x.md5.xxxxx.img` filename or rename it to `update.img`.
+1. Download and extract a [UNIHIKER M10 system image](./unihiker_os_image.md) for **V0.5.0 or later**. Copy the `.img` file to the root of an **exFAT**-formatted USB flash drive or microSD card. Keep the original `unihiker_vx.x.x.md5.xxxxx.img` filename or rename it to `update.img`.
 2. Insert the drive or card into the M10, enter Recovery mode, and select **System Update**.
 3. Press **A** to toggle **Erase user data**. Leave it unchecked to keep your installed libraries, programs, files, and settings. For major upgrades, back up your data first and select **Erase user data**. Press **Home** to start the update or **B** to cancel.
 4. Recovery searches for the image and starts writing it. **Do not power off the board or remove the drive or card during the update.**

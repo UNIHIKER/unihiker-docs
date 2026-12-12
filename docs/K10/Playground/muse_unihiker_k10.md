@@ -475,9 +475,9 @@ Normally, no. The SDK Token, Wi-Fi, Muse pairing, and Cartesia configuration are
 
 No. The computer is needed only for flashing and USB setup. Afterward, close the HTML tool, power K10 from a suitable USB supply, and keep it connected to the network. Speech does not require a computer-side proxy either.
 
-### Can I still use K10's original offline AI or TF card features?
+### Can I still use K10's original offline AI or microSD card features?<a id="can-i-still-use-k10s-original-offline-ai-or-tf-card-features"></a>
 
-This Muse firmware provides the functions described above. It does not include the factory firmware's offline AI or TF card features. To use those features, follow K10's instructions to restore the factory firmware, and back up any data you want to keep first.
+This Muse firmware provides the functions described above. It does not include the factory firmware's offline AI or microSD card features. To use those features, follow K10's instructions to restore the factory firmware, and back up any data you want to keep first.
 
 ## 12. Links
 

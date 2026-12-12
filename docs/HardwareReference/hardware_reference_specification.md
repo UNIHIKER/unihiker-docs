@@ -24,7 +24,7 @@
 | --- | --- |
 | USB Type-C | Connect CPU to a PC for coding; supply power for mainboard |
 | USB TYPE-A | For connecting USB peripherals |
-| Micro SD Socket | Expanding storage space |
+| microSD card slot | Expanding storage space |
 | 3Pin I/O | Support 3 10-bit PWM and 2 12-bit ADC |
 | 4Pin I2C | Independent I2C channel, not shared with onboard I2C components |
 | Edge Connectors | Pin numbers are compatible with micro:bit, 19 independent I/O (Support 1 ×I2C, 1×UART, 2×SPI, 6×12-bit ADC, 5×10-bit PWM) |

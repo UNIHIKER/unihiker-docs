@@ -2,14 +2,14 @@
 
 Welcome to UNIHIKER! Before you start controlling the world around you, you'll need to set up the software to program your board.
 
-The mentioned software can be interacted with UNIHIKER using the Python language.
+You can interact with the UNIHIKER in Python using the software below.
 
- If you are new to programming, you can also start directly from Jupyter Notebook, which eliminates the need for you to go through the software installation process.Alternatively, start with MindPlus, which allows programming in a graphical way without the need to write code.
+If you are new to programming, you can start directly with Jupyter Notebook, which eliminates the need to install software. Alternatively, start with Mind+, which allows you to program graphically without writing code.
 
 Select your preferred choice and continue with the quickstart.
 
 
-- [**Jupyter Notebook(build-in)** - Python](GettingStarted/gettingstarted_jupyternotebook.md)
+- [**Jupyter Notebook (built-in)** - Python](GettingStarted/gettingstarted_jupyternotebook.md)
 - [**Mind+** - Python & Graphical Python](GettingStarted/gettingstarted_mindplus.md)
 - [**VSCode** - Python](GettingStarted/gettingstarted_vscode.md)
 - [**Python IDLE** - Python](GettingStarted/gettingstarted_python_idle.md)
